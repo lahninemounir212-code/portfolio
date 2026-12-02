@@ -6,15 +6,18 @@
 <title>Mounir Lahnine — Génie industriel &amp; Data</title>
 <meta name="description" content="Mounir Lahnine, élève ingénieur en génie industriel (Business & Data Management, ESITH Casablanca). Power BI, Python, performance industrielle, automatisation. Recherche un stage PFE.">
 <meta property="og:title" content="Mounir Lahnine — Génie industriel & Data">
-<meta property="og:description" content="Classification automatique des causes d'arrêt (92 % accuracy), automatisation d'une saisie : de 55 à 20 min par remarque. Recherche un stage PFE.">
+<meta property="og:description" content="Élève ingénieur en génie industriel (ESITH). Ciments du Maroc : classification automatique des causes d'arrêt, 92 % d'accuracy. SRM Marrakech-Safi : de 55 à 20 min par remarque. Recherche un stage PFE.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lahninemounir212-code.github.io/portfolio/">
+<meta property="og:image" content="https://lahninemounir212-code.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23a6c82e%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Arial Narrow,Arial%22 font-weight=%22800%22 font-size=%2230%22 text-anchor=%22middle%22 fill=%22%230f1f4d%22%3EML%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://lahninemounir212-code.github.io/portfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* VOICE: an engineer's dossier — direct, measured, proud of the method; confidential where it must be.
-   IDEA: the Lean A3 report. Each internship is laid out as an A3 sheet (Plan | Do-Check-Act), the way a plant reads a problem.
-   PICTURE: Mounir cut out against ESITH blue, standing in front of his own name set huge in condensed type; his two results beside him.
-   COLOUR and TYPE: ESITH blue #22408f and deep #0f1f4d, white paper, ESITH lime #a6c82e as the single accent; Barlow Condensed for the name, titles and figures, Barlow for text.
-   LAYOUT: poster hero, then two A3 sheets, a Power BI-style dashboard viewer, a skills-to-evidence table, profile and timeline, blue contact band. */
 :root{color-scheme:light dark;
 --bg:light-dark(#f3f5f9,#0a1022);--paper:light-dark(#fff,#111a31);--ink:light-dark(#0e1630,#e7ebf5);--mut:light-dark(#566079,#9ea9c4);
 --line:light-dark(#dae0ea,#26314f);--blue:light-dark(#22408f,#1b3577);--deep:light-dark(#0f1f4d,#0a1530);--lime:#a6c82e;
@@ -72,16 +75,16 @@ header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 .soc{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15.5px;color:var(--onm)}
 .soc a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:32px}.soc a:hover{color:#fff}
 .pic{grid-column:2;grid-row:2/4;align-self:end;position:relative;z-index:2;margin:0 -4% 0 -15%}
-.pic::before{content:"";position:absolute;left:8%;right:8%;top:12%;bottom:0;z-index:-1;background:radial-gradient(closest-side,rgba(150,180,255,.38),transparent);filter:blur(10px)}
+.pic::before{content:"";position:absolute;left:8%;right:8%;top:12%;bottom:0;z-index:-1;background:radial-gradient(closest-side,rgba(170,198,255,.5),transparent);filter:blur(12px)}
 .pic img{width:100%;filter:drop-shadow(0 26px 34px rgba(4,10,36,.45))}
 .res{grid-column:3;grid-row:2/4;align-self:end;position:relative;z-index:3;padding-bottom:clamp(40px,5vw,64px)}
 .r{padding:20px 0;border-top:1px solid rgba(255,255,255,.22)}
-.r strong{display:block;font:700 clamp(46px,4.6vw,66px)/1 var(--cond);white-space:nowrap;color:#fff}
+.r strong{display:block;font:700 clamp(46px,4.6vw,66px)/1 var(--cond);white-space:nowrap;color:var(--lime)}
 .r p{margin:8px 0 8px;font-size:15.5px;line-height:1.45;color:var(--on)}
-.src{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--lime)}
+.src{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:#fff}
 .src svg{width:15px;height:15px;flex:none}
 @media(max-width:1060px){.hin{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:auto auto 1fr auto}.pic{grid-column:2;grid-row:2/4;margin:0 -4% 0 -8%}.res{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding-bottom:40px;border-top:0}.info{padding-bottom:28px}}
-@media(max-width:700px){.hin{grid-template-columns:1fr;padding-top:24px}.avail{grid-column:1}.name{grid-column:1;font-size:clamp(64px,24vw,130px)}.pic{grid-column:1;grid-row:3;justify-self:center;width:min(74%,300px);margin:6px 0 0;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}.info{grid-row:4;padding-top:8px}.res{grid-row:5;grid-template-columns:1fr;padding-bottom:28px}}
+@media(max-width:700px){.hin{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:none;grid-template-areas:'av av' 'nm nm' 'ro ro' 'pc rs' 'ct ct' 'in in' 'so so';column-gap:14px;padding-top:22px}.avail{grid-area:av;margin-bottom:14px}.name{grid-area:nm;font-size:clamp(60px,23vw,124px)}.info{display:contents}.role{grid-area:ro;margin:14px 0 6px;font-size:19px}.intro{grid-area:in;margin:4px 0 14px}.cta{grid-area:ct;margin:22px 0 10px}.soc{grid-area:so;padding-bottom:30px}.pic{grid-area:pc;align-self:end;margin:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.res{grid-area:rs;display:block;align-self:center;padding:0}.r{padding:12px 0}.r strong{font-size:clamp(30px,9vw,42px)}.r p{font-size:14px;margin:6px 0}.src{font-size:13px}}
 /* hero load: one orchestrated moment */
 .js .name b{transform:translateY(105%);animation:up .9s cubic-bezier(.2,.75,.2,1) forwards}
 .js .name span+span b{animation-delay:.12s}
@@ -102,6 +105,10 @@ header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px;font-size:15px;color:var(--mut)}
 .meta b{color:var(--ink);font-weight:600}
 .key{text-align:right;align-self:center}
+.sum{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.sum div{padding:13px 16px}.sum div+div{border-left:1px solid var(--line)}
+.sum b{display:block;font-size:13.5px;font-weight:600;color:var(--blueInk);margin-bottom:3px}.sum p{margin:0;font-size:15.5px;line-height:1.45}
+@media(max-width:760px){.sum{grid-template-columns:1fr}.sum div+div{border-left:0;border-top:1px solid var(--line)}}
 .key strong{display:block;font:800 clamp(52px,5.4vw,76px)/.9 var(--cond);color:var(--blueInk);white-space:nowrap}
 .key span{display:block;font-size:14.5px;color:var(--mut);margin-top:6px;max-width:18ch;margin-left:auto}
 @media(max-width:700px){.a3h{grid-template-columns:1fr}.key{text-align:left}.key span{margin-left:0}}
@@ -269,6 +276,7 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 <main id="top">
 <section class="hero" aria-labelledby="hName">
  <div class="hin">
+  <!-- À CONFIRMER : dates et durée du PFE, mobilité géographique (à ajouter dans la mention ci-dessous) -->
   <p class="avail"><i></i><span data-t="avail">Disponible pour un stage PFE</span></p>
   <h1 class="name" id="hName"><span><b>Mounir</b></span><span><b>Lahnine</b></span></h1>
   <figure class="pic" style="margin-bottom:0"><img src="img/mounir-cut.webp" width="518" height="908" alt="Mounir Lahnine" fetchpriority="high"></figure>
@@ -276,8 +284,8 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
    <p class="role" data-t="role">Élève ingénieur en génie industriel, option Business &amp; Data Management, ESITH Casablanca</p>
    <p class="intro" data-t="intro"></p>
    <div class="cta">
-    <a class="btn pri" href="#experiences" data-t="b1">Voir mes expériences</a>
-    <button class="btn ghost" type="button" data-cv><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6"/></svg><span data-t="b2">Voir mon CV</span></button>
+    <a class="btn pri" href="cv/Mounir_Lahnine_CV.pdf" download data-dl><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="b3">Télécharger mon CV</span></a>
+    <a class="btn ghost" href="#experiences" data-t="b1">Voir mes expériences</a>
    </div>
    <div class="soc">
     <a href="https://www.linkedin.com/in/mounir-lahnine-ba887b38b/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM10 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
@@ -349,6 +357,7 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
     <a href="tel:+212699891468"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+212 699 89 14 68</a>
     <a href="https://www.linkedin.com/in/mounir-lahnine-ba887b38b/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM10 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>linkedin.com/in/mounir-lahnine</a>
     <button type="button" id="copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg><span data-t="c1">Copier l'adresse email</span></button>
+    <a href="cv/Mounir_Lahnine_CV.pdf" download data-dl><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="b4">Télécharger mon CV (PDF)</span></a>
     <button type="button" data-cv><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6"/></svg><span data-t="b2">Voir mon CV</span></button>
    </div>
    <p class="copied" id="copied" aria-live="polite"></p>
@@ -381,7 +390,7 @@ const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 const T={fr:{n1:'Expériences',n2:'Projets',n3:'Compétences',n4:'Profil',n5:'Contact',avail:'Disponible pour un stage PFE',
 role:'Élève ingénieur en génie industriel, option Business & Data Management, ESITH Casablanca',
 intro:"Je relie le terrain et la donnée : je fiabilise les historiques de production, je construis des tableaux de bord Power BI et des modèles Python, et j'automatise les tâches répétitives. Je cherche un PFE en performance industrielle, Business Intelligence ou transformation digitale.",
-b1:'Voir mes expériences',b2:'Voir mon CV',
+b1:'Voir mes expériences',b2:'Voir mon CV',b3:'Télécharger mon CV',b4:'Télécharger mon CV (PDF)',sP:'Problème',sD:'Ce que j’ai fait',sR:'Résultat',
 r1:"accuracy du modèle qui classe automatiquement les causes d'arrêt de production",r1s:'Ciments du Maroc, 2026',
 r2:'par remarque technique après automatisation de la saisie, soit −64 %',r2s:'SRM Marrakech-Safi, 2025',
 h1:'Deux stages, deux problèmes de terrain, deux gains mesurés.',
@@ -409,7 +418,7 @@ conf2:'Nom confidentiel',blur:'Données floutées',logo:'Logo masqué'},
 en:{n1:'Experience',n2:'Projects',n3:'Skills',n4:'Profile',n5:'Contact',avail:'Available for a final-year internship',
 role:'Industrial engineering student, Business & Data Management track, ESITH Casablanca',
 intro:"I connect the shop floor with data: I make production histories reliable, build Power BI dashboards and Python models, and automate repetitive tasks. I am looking for a final-year internship (PFE) in industrial performance, Business Intelligence or digital transformation.",
-b1:'See my experience',b2:'View my CV',
+b1:'See my experience',b2:'View my CV',b3:'Download my CV',b4:'Download my CV (PDF)',sP:'Problem',sD:'What I did',sR:'Result',
 r1:'accuracy of the model that automatically classifies production downtime causes',r1s:'Ciments du Maroc, 2026',
 r2:'per technical remark after automating data entry, a 64% cut',r2s:'SRM Marrakech-Safi, 2025',
 h1:'Two internships, two shop-floor problems, two measured gains.',
@@ -453,7 +462,7 @@ const IMG={
 /* A3 sheets */
 const A3=[
 {id:'xp-cim',org:'cim',key:'92 %',keyEn:'92%',shots:['cim-overview','cim-types','cim-monthly','cim-matrix'],tools:['Power BI','Power Query','DAX','Python','Pandas','scikit-learn','TF-IDF','PDCA'],
-fr:{t:'Arrêts de production : un historique exploitable et des causes classées automatiquement',when:'juil. – sept. 2026',role:'Stage Data & performance industrielle',keyL:'accuracy du modèle de classification',
+fr:{sum:['Six mois d’arrêts saisis en texte libre, difficiles à exploiter ; une grande part classée « autre / non renseigné ».','Un rapport Power BI de 4 pages et un modèle Python qui classe automatiquement les causes d’arrêt.','92 % d’accuracy (F1-macro 0,88), mesurés hors ligne, et un plan PDCA pour la suite.'],t:'Arrêts de production : un historique exploitable et des causes classées automatiquement',when:'juil. – sept. 2026',role:'Stage Data & performance industrielle',keyL:'accuracy du modèle de classification',
 P:[['Contexte',"<p>En cimenterie, chaque arrêt d'atelier (broyage, cuisson, convoyage) pèse directement sur la production. Les opérateurs décrivent chaque arrêt en texte libre.</p>"],
 ['Situation initiale',"<p>Six mois d'historique en texte libre, difficiles à exploiter pour le pilotage, avec une part importante d'arrêts classés « autre / non renseigné ».</p>"],
 ['Objectifs','<ul><li>Donner de la visibilité sur les arrêts : nombre, durée, MTTR.</li><li>Identifier les causes et les équipements critiques.</li><li>Classer automatiquement les descriptions d’arrêts.</li></ul>'],
@@ -461,7 +470,7 @@ P:[['Contexte',"<p>En cimenterie, chaque arrêt d'atelier (broyage, cuisson, con
 D:[['Réalisation','<p>Un rapport Power BI de 4 pages et un pipeline de classification de texte en Python.</p>@SHOTS<div class="pipe"><span>Descriptions opérateurs</span><i>›</i><span>Nettoyage du texte</span><i>›</i><span>TF-IDF (1-2 grammes)</span><i>›</i><span>Régression logistique</span><i>›</i><span>7 classes de causes</span></div>'],
 ['Résultats','<div class="mets"><div><b>92 %</b><small>accuracy</small></div><div><b>0,88</b><small>F1-macro</small></div><div><b>0,892 ± 0,040</b><small>validation croisée, 5 plis</small></div></div><p class="cav">Scores mesurés hors ligne sur l’historique ; ils ne garantissent pas les performances du modèle en production.</p>'],
 ['Suivi','<p>Un plan d’amélioration continue (PDCA) pour fiabiliser les données et suivre les KPI.</p>']]},
-en:{t:'Production downtime: a usable history and automatically classified causes',when:'Jul – Sep 2026',role:'Data & industrial performance internship',keyL:'accuracy of the classification model',
+en:{sum:['Six months of stoppages recorded as free text, hard to use; a large share labelled “other / not specified”.','A 4-page Power BI report and a Python model that automatically classifies downtime causes.','92% accuracy (macro F1 0.88), measured offline, plus a PDCA plan for follow-up.'],t:'Production downtime: a usable history and automatically classified causes',when:'Jul – Sep 2026',role:'Data & industrial performance internship',keyL:'accuracy of the classification model',
 P:[['Background','<p>In a cement plant, every workshop stoppage (grinding, kiln, conveying) directly affects output. Operators describe each stoppage as free text.</p>'],
 ['Current condition','<p>Six months of free-text history that was hard to use for performance management, with a large share of stoppages labelled “other / not specified”.</p>'],
 ['Goals','<ul><li>Give visibility on stoppages: count, duration, MTTR.</li><li>Identify the main causes and critical equipment.</li><li>Automatically classify downtime descriptions.</li></ul>'],
@@ -470,14 +479,14 @@ D:[['Delivery','<p>A 4-page Power BI report and a text-classification pipeline i
 ['Results','<div class="mets"><div><b>92%</b><small>accuracy</small></div><div><b>0.88</b><small>macro F1</small></div><div><b>0.892 ± 0.040</b><small>5-fold cross-validation</small></div></div><p class="cav">Scores measured offline on historical data; they do not guarantee the model’s performance in live production.</p>'],
 ['Follow-up','<p>A continuous-improvement (PDCA) plan to make the data reliable and track the KPIs.</p>']]}},
 {id:'xp-eau',org:'eau',key:'−64 %',keyEn:'−64%',shots:['app-eau'],tools:['HTML','CSS','JavaScript','Rokhas.ma'],
-fr:{t:'Remarques techniques sur Rokhas.ma : de la saisie manuelle à l’injection automatique',when:'juil. 2025',role:'Stage génie industriel',keyL:'de temps de traitement par remarque',
+fr:{sum:['Des remarques techniques saisies à la main sur Rokhas.ma : 55 minutes chacune.','Une application web qui structure le formulaire et injecte les données automatiquement.','20 minutes par remarque : 35 minutes gagnées, soit −64 %.'],t:'Remarques techniques sur Rokhas.ma : de la saisie manuelle à l’injection automatique',when:'juil. 2025',role:'Stage génie industriel',keyL:'de temps de traitement par remarque',
 P:[['Contexte',"<p>Pour les demandes d'autorisation de construire, le service émet des remarques techniques « eau et assainissement », saisies sur Rokhas.ma, la plateforme nationale des autorisations d'urbanisme.</p>"],
 ['Situation initiale','<p>Chaque remarque était saisie à la main, une par une : 55 minutes de traitement par remarque, mesurées sur le terrain.</p>'],
 ['Objectifs','<ul><li>Identifier les étapes répétitives de la saisie.</li><li>Proposer une solution digitale simple à adopter.</li><li>Mesurer l’impact réel sur le temps de traitement.</li></ul>'],
 ['Analyse','<ul><li>Observation du processus existant.</li><li>Chronométrage du traitement de chaque remarque.</li><li>Repérage des étapes répétitives de la saisie.</li></ul>']],
 D:[['Solution','<p>Une application web (HTML, CSS, JavaScript) : un formulaire structuré (numéro Rokhas, titre foncier, propriétaire, situation, consistance du projet) qui prépare les données et les injecte automatiquement.</p>@SHOTS'],
 ['Résultats','@BARS<p class="cav">Temps mesuré à nouveau après la mise en place de l’application.</p>']]},
-en:{t:'Technical remarks on Rokhas.ma: from manual entry to automatic injection',when:'Jul 2025',role:'Industrial engineering internship',keyL:'processing time per remark',
+en:{sum:['Technical remarks typed by hand into Rokhas.ma: 55 minutes each.','A web application that structures the form and enters the data automatically.','20 minutes per remark: 35 minutes saved, a 64% cut.'],t:'Technical remarks on Rokhas.ma: from manual entry to automatic injection',when:'Jul 2025',role:'Industrial engineering internship',keyL:'processing time per remark',
 P:[['Background','<p>For building-permit applications, the department issues water and sanitation technical remarks, entered on Rokhas.ma, Morocco’s national platform for planning permits.</p>'],
 ['Current condition','<p>Each remark was typed by hand, one at a time: 55 minutes of processing per remark, measured on site.</p>'],
 ['Goals','<ul><li>Identify the repetitive steps of data entry.</li><li>Propose a digital solution that is easy to adopt.</li><li>Measure the real impact on processing time.</li></ul>'],
@@ -543,7 +552,8 @@ function a3html(a){const c=a[L],t=T[L],o=ORG[a.org][L];
  const blk=(arr,start)=>arr.map(([h,v],i)=>`<div class="blk"><i>${start+i}</i><div><h4>${h}</h4>${v.replace('@SHOTS',shots).replace('@BARS',bars())}</div></div>`).join('');
  return `<article class="a3" id="${a.id}" aria-labelledby="${a.id}-t">
  <div class="a3h"><div><h3 id="${a.id}-t">${c.t}</h3><div class="meta"><b>${o}</b><span>${c.when}</span><span>${c.role}</span></div></div>
- <div class="key"><strong>${L==='fr'?a.key:a.keyEn}</strong><span>${c.keyL}</span></div></div>
+ <div class="key"><strong>${L==='fr'?a.key:a.keyEn}</strong><span>${c.keyL}</span></div>
+ <div class="sum">${[t.sP,t.sD,t.sR].map((h,i)=>`<div><b>${h}</b><p>${c.sum[i]}</p></div>`).join('')}</div></div>
  <div class="a3b"><div class="col"><div class="colh"><i class="on">P</i><span>${t.plan}</span></div>${blk(c.P,1)}</div>
  <div class="col"><div class="colh"><i class="on">D</i><i class="on">C</i><i class="on">A</i><span>${t.dca}</span></div>${blk(c.D,5)}</div></div>
  <div class="a3f"><span>${t.tools}</span>${a.tools.map(x=>`<span class="chip">${x}</span>`).join('')}</div></article>`}
@@ -628,6 +638,8 @@ $('#burger').onclick=()=>{const o=$('#links').classList.toggle('open');$('#burge
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText('lahninemounir212@gmail.com');$('#copied').textContent=T[L].copied}catch(e){$('#copied').textContent=T[L].copyFail}};
 
 render();onScroll();
+/* if the PDF is not reachable (preview), CV buttons open the viewer instead */
+fetch('cv/Mounir_Lahnine_CV.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)throw 0}).catch(()=>$$('[data-dl]').forEach(a=>{a.removeAttribute('href');a.removeAttribute('download');a.setAttribute('role','button');a.tabIndex=0;a.dataset.cv=''}));
 }
 </script>
 </body>
