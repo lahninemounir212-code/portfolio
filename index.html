@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mounir Lahnine — Génie industriel &amp; Data</title>
-<meta name="description" content="Mounir Lahnine, élève ingénieur en génie industriel (Business & Data Management, ESITH Casablanca). Power BI, Python, performance industrielle, automatisation. Recherche un stage PFE.">
+<meta name="description" content="Mounir Lahnine, élève ingénieur en génie industriel (Business & Data Management, ESITH Casablanca). Power BI, Python, Lean, performance industrielle. Recherche un stage PFE.">
 <meta property="og:title" content="Mounir Lahnine — Génie industriel & Data">
 <meta property="og:description" content="Élève ingénieur en génie industriel (ESITH). Ciments du Maroc : classification automatique des causes d'arrêt, 92 % d'accuracy. SRM Marrakech-Safi : de 55 à 20 min par remarque. Recherche un stage PFE.">
 <meta property="og:type" content="website">
@@ -19,30 +19,33 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#f3f5f9,#0a1022);--paper:light-dark(#fff,#111a31);--ink:light-dark(#0e1630,#e7ebf5);--mut:light-dark(#566079,#9ea9c4);
---line:light-dark(#dae0ea,#26314f);--blue:light-dark(#22408f,#1b3577);--deep:light-dark(#0f1f4d,#0a1530);--lime:#a6c82e;
---limeInk:light-dark(#4a6300,#c3df5a);--blueInk:light-dark(#22408f,#a9bcff);--tint:light-dark(#e9eef9,#18233f);--on:#f4f7ff;--onm:#c6d1ef;
---cond:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--sans:Barlow,system-ui,"Segoe UI",sans-serif}
+--bg:light-dark(#f3f5f9,#0a1022);--paper:light-dark(#fff,#111a31);--ink:light-dark(#0e1630,#e7ebf5);--mut:light-dark(#556079,#9ea9c4);
+--line:light-dark(#d8dee9,#27324f);--blue:light-dark(#22408f,#1b3577);--deep:light-dark(#0f1f4d,#0a1530);--lime:#a6c82e;--limeD:#8fae1f;
+--limeInk:light-dark(#4a6300,#c3df5a);--blueInk:light-dark(#22408f,#a9bcff);--tint:light-dark(#e9eef9,#18233f);--grid:light-dark(rgba(34,64,143,.06),rgba(169,188,255,.06));
+--on:#f4f7ff;--onm:#c6d1ef;--cond:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--sans:Barlow,system-ui,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{margin:0;text-wrap:balance}
-h2{font:700 clamp(34px,4.4vw,52px)/1.02 var(--cond);letter-spacing:-.005em}
-h3{font:700 clamp(24px,2.4vw,30px)/1.08 var(--cond)}
-p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%;height:auto}
-button{font:inherit;color:inherit}
+h1,h2,h3,h4,h5{margin:0;text-wrap:balance}
+h2{font:700 clamp(34px,4.4vw,52px)/1.02 var(--cond);letter-spacing:-.005em;max-width:24ch}
+h3{font:700 clamp(25px,2.6vw,33px)/1.08 var(--cond)}
+p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding:clamp(64px,8vw,112px) max(5vw,18px)}
-.lead{font-size:18.5px;color:var(--mut);max-width:62ch;margin:16px 0 0}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,background-color .2s,border-color .2s}
+.lead{font-size:18.5px;color:var(--mut);max-width:64ch;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,background-color .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.pri{background:var(--lime);color:#0f1f4d}.btn.pri:hover{background:#b6d63e}
-.btn.ghost{border-color:rgba(255,255,255,.45);color:var(--on);background:transparent}.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:var(--on);background:transparent}.btn.ghost:hover{background:rgba(255,255,255,.1)}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 svg.i{width:20px;height:20px;flex:none}
-.lockc{display:inline-flex;align-items:center;gap:6px;font:600 13px var(--sans);padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--blueInk);white-space:nowrap}
-.lockc svg{width:13px;height:13px}
+.chip{font-size:14px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);white-space:nowrap}
+/* kaizen burst: the Lean mark for an improvement */
+.kz{position:relative;display:inline-grid;place-items:center;flex:none}
+.kz svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.kz svg{fill:var(--lime);stroke:#0f1f4d;stroke-width:2.5;stroke-linejoin:round}
+.kz i{position:relative;font:800 1em/1 var(--cond);font-style:normal;color:#0f1f4d;white-space:nowrap}
 /* nav */
 header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 .nav{display:flex;align-items:center;gap:18px;height:64px;padding:0 max(5vw,18px);max-width:1340px;margin:0 auto}
@@ -56,145 +59,177 @@ header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 .lang button[aria-pressed=true]{background:var(--lime);color:#0f1f4d}
 .burger{display:none;background:none;border:0;color:var(--on);width:44px;height:44px;cursor:pointer}
 #prog{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--lime);transform-origin:0 50%;transform:scaleX(0)}
-@media(max-width:940px){.burger{display:grid;place-items:center}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--deep);padding:8px max(5vw,18px) 18px;border-top:1px solid rgba(255,255,255,.08)}.links.open{display:flex}.links a{padding:13px 12px}.lang{margin-left:auto}}
+@media(max-width:940px){.burger{display:grid;place-items:center}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--deep);padding:8px max(5vw,18px) 18px}.links.open{display:flex}.links a{padding:13px 12px}.lang{margin-left:auto}}
 @media(max-width:400px){.logo span{display:none}}
 /* hero */
 .hero{position:relative;background:var(--blue);color:var(--on);overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(70% 80% at 58% 45%,#000 20%,transparent 78%);mask-image:radial-gradient(70% 80% at 58% 45%,#000 20%,transparent 78%)}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:38%;z-index:-1;background:linear-gradient(transparent,rgba(9,20,56,.42))}
-.hin{max-width:1240px;margin:0 auto;padding:34px max(5vw,18px) 0;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.74fr) minmax(0,.6fr);grid-template-rows:auto auto 1fr;column-gap:clamp(18px,2.6vw,40px);position:relative}
-.avail{grid-column:1/3;display:inline-flex;align-items:center;gap:10px;justify-self:start;font-size:15px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.1);margin:0 0 18px}
+.bgmap{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 45%);mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 45%)}
+.bgmap g{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.6}
+.bgmap text{fill:rgba(255,255,255,.2);stroke:none;font:600 15px var(--cond)}
+.bgmap .kzb{stroke:rgba(166,200,46,.55)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:36%;z-index:-1;background:linear-gradient(transparent,rgba(9,20,56,.45))}
+.hin{max-width:1240px;margin:0 auto;padding:34px max(5vw,18px) 0;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.72fr) minmax(0,.68fr);grid-template-rows:auto auto 1fr;column-gap:clamp(18px,2.6vw,40px);position:relative}
+.avail{grid-column:1/3;display:inline-flex;align-items:center;gap:10px;justify-self:start;font-size:15px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.12);margin:0 0 18px}
 .avail i{width:9px;height:9px;border-radius:50%;background:var(--lime)}
 .name{grid-column:1/3;grid-row:2;position:relative;z-index:1;font:800 clamp(78px,12.6vw,186px)/.84 var(--cond);text-transform:uppercase;letter-spacing:-.01em;color:#fff}
-.name span{display:block;overflow:hidden;padding-bottom:.04em}
-.name span b{display:block;font-weight:inherit}
+.name span{display:block;overflow:hidden;padding-bottom:.04em}.name b{display:block;font-weight:inherit}
 .info{grid-column:1;grid-row:3;position:relative;z-index:3;padding:26px 0 clamp(40px,5vw,64px)}
 .role{font:600 21px/1.3 var(--cond);letter-spacing:.01em;color:#fff;margin-bottom:12px;max-width:34ch}
-.info .intro{color:var(--onm);max-width:46ch}
+.intro{color:var(--onm);max-width:46ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 18px}
 .soc{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15.5px;color:var(--onm)}
 .soc a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:32px}.soc a:hover{color:#fff}
-.pic{grid-column:2;grid-row:2/4;align-self:end;position:relative;z-index:2;margin:0 -4% 0 -15%}
-.pic::before{content:"";position:absolute;left:8%;right:8%;top:12%;bottom:0;z-index:-1;background:radial-gradient(closest-side,rgba(170,198,255,.5),transparent);filter:blur(12px)}
+.pic{grid-column:2;grid-row:2/4;align-self:end;position:relative;z-index:2;margin:0 -6% 0 -9%}
+.pic::before{content:"";position:absolute;left:6%;right:6%;top:10%;bottom:0;z-index:-1;background:radial-gradient(closest-side,rgba(175,200,255,.5),transparent);filter:blur(12px)}
 .pic img{width:100%;filter:drop-shadow(0 26px 34px rgba(4,10,36,.45))}
-.res{grid-column:3;grid-row:2/4;align-self:end;position:relative;z-index:3;padding-bottom:clamp(40px,5vw,64px)}
-.r{padding:20px 0;border-top:1px solid rgba(255,255,255,.22)}
-.r strong{display:block;font:700 clamp(46px,4.6vw,66px)/1 var(--cond);white-space:nowrap;color:var(--lime)}
-.r p{margin:8px 0 8px;font-size:15.5px;line-height:1.45;color:var(--on)}
-.src{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:#fff}
-.src svg{width:15px;height:15px;flex:none}
-@media(max-width:1060px){.hin{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:auto auto 1fr auto}.pic{grid-column:2;grid-row:2/4;margin:0 -4% 0 -8%}.res{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding-bottom:40px;border-top:0}.info{padding-bottom:28px}}
-@media(max-width:700px){.hin{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:none;grid-template-areas:'av av' 'nm nm' 'ro ro' 'pc rs' 'ct ct' 'in in' 'so so';column-gap:14px;padding-top:22px}.avail{grid-area:av;margin-bottom:14px}.name{grid-area:nm;font-size:clamp(60px,23vw,124px)}.info{display:contents}.role{grid-area:ro;margin:14px 0 6px;font-size:19px}.intro{grid-area:in;margin:4px 0 14px}.cta{grid-area:ct;margin:22px 0 10px}.soc{grid-area:so;padding-bottom:30px}.pic{grid-area:pc;align-self:end;margin:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.res{grid-area:rs;display:block;align-self:center;padding:0}.r{padding:12px 0}.r strong{font-size:clamp(30px,9vw,42px)}.r p{font-size:14px;margin:6px 0}.src{font-size:13px}}
+.res{grid-column:3;grid-row:2/4;align-self:end;position:relative;z-index:3;padding-bottom:clamp(40px,5vw,60px);display:grid;gap:16px}
+.db{position:relative;border:1.5px solid rgba(255,255,255,.55);background:rgba(10,22,62,.28);backdrop-filter:blur(2px)}
+.db h2{font:600 14px/1 var(--sans);letter-spacing:0;max-width:none;padding:10px 14px;border-bottom:1.5px solid rgba(255,255,255,.35);color:#fff}
+.db strong{display:block;padding:12px 14px 0;font:700 clamp(38px,3.4vw,50px)/1 var(--cond);color:var(--lime);white-space:nowrap}
+.db p{margin:0;padding:6px 14px 14px;font-size:15px;line-height:1.45;color:var(--on)}
+.db .kz{position:absolute;top:-18px;right:-14px;width:44px;height:44px;font-size:12px}
+@media(max-width:1060px){.hin{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:auto auto 1fr auto}.pic{grid-column:2;grid-row:2/4;margin:0 -4% 0 -8%}.res{grid-column:1/-1;grid-row:4;grid-template-columns:1fr 1fr;padding:20px 0 40px}.info{padding-bottom:28px}}
+@media(max-width:700px){.hin{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:none;grid-template-areas:'av av' 'nm nm' 'ro ro' 'pc rs' 'ct ct' 'in in' 'so so';column-gap:12px;padding-top:22px}
+.avail{grid-area:av;margin-bottom:14px}.name{grid-area:nm;font-size:clamp(60px,23vw,124px)}.info{display:contents}.role{grid-area:ro;margin:14px 0 14px;font-size:19px}.intro{grid-area:in;margin:4px 0 14px}.cta{grid-area:ct;margin:22px 0 10px}.soc{grid-area:so;padding-bottom:30px}
+.pic{grid-area:pc;align-self:end;margin:0;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.res{grid-area:rs;align-self:center;padding:0;grid-template-columns:1fr;gap:18px}.db h2{font-size:12.5px;padding:8px 10px}.db strong{font-size:clamp(30px,9vw,40px);padding:9px 10px 0}.db p{font-size:13.5px;padding:4px 10px 10px}.db .kz{width:34px;height:34px;top:-14px;right:-8px;font-size:10px}}
 /* hero load: one orchestrated moment */
-.js .name b{transform:translateY(105%);animation:up .9s cubic-bezier(.2,.75,.2,1) forwards}
-.js .name span+span b{animation-delay:.12s}
-.js .pic{opacity:0;transform:translateY(30px);animation:rise 1s .35s cubic-bezier(.2,.75,.2,1) forwards}
-.js .info,.js .res,.js .avail{opacity:0;animation:fade .8s .6s ease forwards}
-@keyframes up{to{transform:none}}@keyframes rise{to{opacity:1;transform:none}}@keyframes fade{to{opacity:1}}
+.js .name b{transform:translateY(105%);animation:up .9s .15s cubic-bezier(.2,.75,.2,1) forwards}
+.js .name span+span b{animation-delay:.27s}
+.js .pic{opacity:0;transform:translateY(30px);animation:rise 1s .45s cubic-bezier(.2,.75,.2,1) forwards}
+.js .info,.js .res,.js .avail{opacity:0;animation:fade .8s .7s ease forwards}
+.js .bgmap .dr>*{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s .1s ease forwards}
+@keyframes up{to{transform:none}}@keyframes rise{to{opacity:1;transform:none}}@keyframes fade{to{opacity:1}}@keyframes draw{to{stroke-dashoffset:0}}
 /* section heads */
-.sh{margin-bottom:44px;max-width:860px}.sh h2{max-width:24ch}
-.sh.two{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 60px;align-items:end}
+.sh{margin-bottom:44px;max-width:900px}
+.sh.two{max-width:none;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 60px;align-items:end}
 @media(max-width:860px){.sh.two{grid-template-columns:1fr}}
-.note{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15.5px;color:var(--mut)}
+.note{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15.5px;color:var(--mut);margin:0}
 .note svg{width:20px;height:20px;flex:none;color:var(--blueInk);margin-top:2px}
-/* A3 sheets */
-.a3s{display:grid;gap:40px}
-.a3{background:var(--paper);border:1px solid var(--line);border-radius:6px;box-shadow:0 30px 60px -44px rgba(15,31,77,.5)}
-.a3h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;padding:26px clamp(20px,3vw,34px);border-bottom:2px solid var(--ink)}
-.a3h h3{font-size:clamp(26px,2.7vw,34px);max-width:30ch}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px;font-size:15px;color:var(--mut)}
-.meta b{color:var(--ink);font-weight:600}
-.key{text-align:right;align-self:center}
-.sum{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+/* case studies */
+.cases{display:grid;gap:44px}
+.case{background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 34px 64px -48px rgba(15,31,77,.55);overflow:hidden}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 36px;align-items:center;padding:28px clamp(20px,3vw,36px) 22px}
+.co{font-weight:600;margin:0 0 2px}.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;color:var(--mut);margin-bottom:12px}
+.ch h3{max-width:28ch}
+.keyw{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.keyw .kz{width:136px;height:136px;font-size:36px}
+.keyw span{font-size:14.5px;color:var(--mut);max-width:17ch;line-height:1.35}
+@media(max-width:640px){.ch{grid-template-columns:1fr}.keyw{flex-direction:row;text-align:left;gap:14px}.keyw .kz{width:104px;height:104px;font-size:28px}}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 clamp(20px,3vw,36px);border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .sum div{padding:13px 16px}.sum div+div{border-left:1px solid var(--line)}
 .sum b{display:block;font-size:13.5px;font-weight:600;color:var(--blueInk);margin-bottom:3px}.sum p{margin:0;font-size:15.5px;line-height:1.45}
 @media(max-width:760px){.sum{grid-template-columns:1fr}.sum div+div{border-left:0;border-top:1px solid var(--line)}}
-.key strong{display:block;font:800 clamp(52px,5.4vw,76px)/.9 var(--cond);color:var(--blueInk);white-space:nowrap}
-.key span{display:block;font-size:14.5px;color:var(--mut);margin-top:6px;max-width:18ch;margin-left:auto}
-@media(max-width:700px){.a3h{grid-template-columns:1fr}.key{text-align:left}.key span{margin-left:0}}
-.a3b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
-.col{padding:0 clamp(20px,3vw,34px) 18px}
-.col+.col{border-left:1px solid var(--line)}
-.colh{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:600;color:var(--mut)}
-.colh i{display:grid;place-items:center;width:26px;height:26px;border-radius:5px;background:var(--tint);color:var(--blueInk);font:800 15px var(--cond);font-style:normal}
-.colh i.on{background:var(--blue);color:#fff}
-.blk{display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px dashed var(--line)}
-.blk:last-child{border-bottom:0}
-.blk>i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--blueInk);color:var(--blueInk);font:700 15px var(--cond);font-style:normal}
-.blk h4{font:600 16.5px/1.3 var(--sans);margin:3px 0 6px}
-.blk p,.blk li{font-size:16px;color:light-dark(#2b3550,#cdd4e6)}
-.blk p:last-child{margin:0}
-.blk ul{margin:0;padding-left:18px}.blk li{margin-bottom:4px}
-@media(max-width:900px){.a3b{grid-template-columns:1fr}.col+.col{border-left:0;border-top:1px solid var(--line)}}
-.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
-.thumbs.one{grid-template-columns:1fr}
-.th{position:relative;border:0;padding:0;background:var(--deep);border-radius:6px;overflow:hidden;cursor:zoom-in;text-align:left}
-.th img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;transition:transform .4s}
-.th:hover img{transform:scale(1.03)}
-.th span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 7px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(8,16,44,.85))}
-.blur{position:absolute;top:8px;right:8px;display:inline-flex;gap:5px;align-items:center;font:600 12.5px var(--sans);padding:4px 9px;border-radius:6px;background:rgba(15,31,77,.9);color:#fff}
-.blur svg{width:12px;height:12px}
-.pipe{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
-.pipe span{font-size:14px;padding:6px 11px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
-.pipe i{font-style:normal;color:var(--limeInk);font-weight:700}
-.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.mets div{background:var(--tint);border-radius:6px;padding:12px 14px}
-.mets b{display:block;font:700 clamp(24px,2.4vw,30px)/1.05 var(--cond);white-space:nowrap}
-.mets small{font-size:13.5px;color:var(--mut)}
-@media(max-width:600px){.thumbs:not(.one){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px}.thumbs:not(.one) .th{flex:0 0 82%;scroll-snap-align:start}}
-@media(max-width:480px){.mets{grid-template-columns:1fr 1fr}.mets div:nth-child(3):last-child{grid-column:1/-1}}
+/* value stream map */
+.flow{margin:22px clamp(20px,3vw,36px) 0;padding:20px clamp(14px,2vw,24px) 18px;border-radius:8px;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--line)}
+.flow figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font-size:14px;color:var(--mut);margin-top:14px}
+.flow figcaption b{color:var(--ink);font-weight:600}
+.leg{display:inline-flex;align-items:center;gap:8px}.leg .kz{width:24px;height:24px}.leg .kz svg{stroke-width:5}
+.row+.row{margin-top:20px;padding-top:18px;border-top:1.5px dashed var(--line)}
+.rl{display:inline-flex;align-items:center;gap:8px;font:700 15px var(--cond);letter-spacing:.02em;color:var(--mut);margin-bottom:10px}
+.rl.after{color:var(--limeInk)}
+.nodes{display:flex;align-items:center}
+.pb{position:relative;flex:1 1 0;background:var(--paper);border:2px solid var(--ink);border-radius:2px}
+.pb>b{display:block;font:700 16.5px/1.15 var(--cond);padding:8px 10px;border-bottom:2px solid var(--ink)}
+.pb.hi>b{background:var(--lime);color:#0f1f4d}
+.pb>p{margin:0;padding:8px 10px 10px;font-size:14px;line-height:1.4}
+.pb dl{margin:0;border-top:2px solid var(--ink);font-size:13.5px}
+.pb dl div{display:flex;justify-content:space-between;gap:8px;padding:5px 10px}.pb dl div+div{border-top:1px solid var(--line)}
+.pb dt{color:var(--mut)}.pb dd{margin:0;font-weight:700;white-space:nowrap}
+.pb .kz{position:absolute;top:-30px;right:-20px;width:68px;height:68px;font-size:14px;z-index:2}.pb .kz i{font-size:13.5px}
+.cn{flex:0 0 58px;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--ink)}
+.cn small{font-size:12px;color:var(--mut);text-align:center;line-height:1.2;max-width:80px}.cn.iv{flex-basis:88px}
+.push{display:block;width:46px;height:18px;background:repeating-linear-gradient(90deg,currentColor 0 4px,transparent 4px 8px) 0 4px/34px 10px no-repeat;position:relative}
+.push::after{content:"";position:absolute;right:0;top:0;border-left:13px solid currentColor;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.zz{width:50px;height:20px;overflow:visible}
+.tri{width:34px;height:30px}
+@media(max-width:1100px){.nodes{flex-direction:column;align-items:stretch;max-width:560px;margin:0 auto}.cn{flex:none;flex-direction:row;justify-content:center;padding:6px 0;gap:10px}.cn .push,.cn .zz{transform:rotate(90deg)}.cn small{max-width:none}.pb .kz{right:-10px}}
+@media(max-width:760px){.row .same,.row .same+.cn,.row .cn:has(+.same){display:none}}
+/* deliverables */
+.deliv{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 32px;padding:26px clamp(20px,3vw,36px) 8px;align-items:start}
+@media(max-width:900px){.deliv{grid-template-columns:1fr}}
+.mon{background:#0b1430;border-radius:12px;padding:10px 10px 0;box-shadow:0 22px 40px -26px rgba(4,10,36,.7)}
+.mon .scr{display:block;width:100%;border:0;padding:0;background:#000;border-radius:5px 5px 0 0;overflow:hidden;cursor:zoom-in;position:relative}
+.mon .scr img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.ptabs{display:flex;overflow-x:auto;gap:2px;background:#e9ecf2;border-radius:0 0 4px 4px;margin:0 -10px;padding:0 10px}
+:root[data-theme=dark] .ptabs{background:#1b2540}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ptabs{background:#1b2540}}
+.ptabs button{flex:none;border:0;background:none;padding:9px 12px 8px;font-size:13.5px;cursor:pointer;color:light-dark(#3b4660,#b8c2da);border-top:3px solid transparent}
+.ptabs button[aria-selected=true]{border-top-color:var(--lime);color:light-dark(#0e1630,#fff);font-weight:600;background:light-dark(#fff,#111a31)}
+.stand{width:22%;height:16px;margin:0 auto;background:light-dark(#c9d0de,#27324f);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.blur{position:absolute;top:10px;left:10px;display:inline-flex;gap:6px;align-items:center;font:600 12.5px var(--sans);padding:5px 10px;border-radius:6px;background:rgba(15,31,77,.92);color:#fff}
+.blur svg{width:13px;height:13px}
+.brw{border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 22px 40px -28px rgba(4,10,36,.6);background:var(--paper)}
+.brw .bar{display:flex;align-items:center;gap:7px;height:34px;padding:0 12px;background:light-dark(#e9edf5,#1b2540);font-size:13px;color:var(--mut)}
+.brw .bar i{width:10px;height:10px;border-radius:50%;background:light-dark(#c4cbd8,#3a4669)}.brw .bar span{margin-left:8px}
+.brw button{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.side h4{font:700 22px var(--cond);margin:2px 0 12px}
+.mets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.mets div{background:var(--tint);border-radius:6px;padding:12px 14px}.mets div:first-child{grid-column:1/-1}
+.mets b{display:block;font:700 clamp(26px,2.6vw,34px)/1.05 var(--cond);white-space:nowrap}.mets small{font-size:13.5px;color:var(--mut)}
 .cav{font-size:14.5px;color:var(--mut)}
-.bars{margin:4px 0 10px}
-.bar{margin-bottom:12px}
-.bar div{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:5px}
-.bar div b{font:700 19px var(--cond);white-space:nowrap}
-.bar i{display:block;height:24px;border-radius:4px;background:light-dark(#c8d0e0,#34426a);width:var(--w);transform-origin:0 50%}
+.fields{list-style:none;margin:0 0 14px;padding:0;border:2px solid var(--ink)}.fields li{display:flex;align-items:center;gap:10px;padding:9px 12px;font-size:15.5px}.fields li+li{border-top:1px solid var(--line)}.fields li::before{content:"";width:16px;height:16px;flex:none;border-radius:3px;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%230f1f4d' stroke-width='2.2'/%3E%3C/svg%3E") center/14px no-repeat}
+.bars{margin:4px 0 12px}.bar{margin-bottom:12px}
+.bar div{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:5px}.bar div b{font:700 20px var(--cond);white-space:nowrap}
+.bar i{display:block;height:26px;border-radius:3px;background:light-dark(#c8d0e0,#34426a);width:var(--w);transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .bar.after i{background:var(--lime)}
 .js .bars:not(.go) .bar i{transform:scaleX(0)}
-.bars .bar i{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-.a3f{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px clamp(20px,3vw,34px);border-top:1px solid var(--line);font-size:14.5px;color:var(--mut)}
-.chip{font-size:14px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
+/* A3 detail */
+.a3{margin:18px clamp(20px,3vw,36px) 0;border-top:1px solid var(--line)}
+.a3 summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:600;color:var(--blueInk);min-height:44px}
+.a3 summary::-webkit-details-marker{display:none}
+.a3 summary svg{width:18px;height:18px;transition:transform .25s}.a3[open] summary svg{transform:rotate(90deg)}
+.a3b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 36px;padding-bottom:10px}
+.colh{display:flex;align-items:center;gap:8px;padding:6px 0 10px;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:600;color:var(--mut)}
+.colh i{display:grid;place-items:center;width:24px;height:24px;border-radius:4px;background:var(--blue);color:#fff;font:800 14px var(--cond);font-style:normal}
+.blk{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px dashed var(--line)}.blk:last-child{border-bottom:0}
+.blk>i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--blueInk);color:var(--blueInk);font:700 14px var(--cond);font-style:normal}
+.blk h5{font:600 16px/1.3 var(--sans);margin:2px 0 4px}.blk p,.blk li{font-size:15.5px;color:light-dark(#2b3550,#cdd4e6)}.blk p:last-child{margin:0}.blk ul{margin:0;padding-left:18px}
+@media(max-width:820px){.a3b{grid-template-columns:1fr}}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px clamp(20px,3vw,36px);margin-top:12px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mut)}
 /* viewer */
 .alt{background:light-dark(#e8ecf4,#0d1530)}
-.vw{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.vlist{border-right:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:4px}
+.app{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -46px rgba(15,31,77,.55)}
+.appbar{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;background:var(--deep);color:var(--onm);font-size:14px}
+.appbar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25)}.appbar span{margin-left:8px;color:#fff;font-weight:600}
+.vw{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+.vlist{border-right:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:4px;background:var(--bg)}
 .vlist button{border:0;background:none;text-align:left;padding:13px 14px;border-radius:8px;cursor:pointer;display:block;width:100%}
-.vlist button:hover{background:var(--bg)}
-.vlist button[aria-selected=true]{background:var(--tint)}
-.vlist small{display:block;font-size:13px;font-weight:600;color:var(--limeInk)}
-.vlist b{display:block;font:700 19px/1.15 var(--cond);margin-top:2px}
-.vstage{padding:18px;display:flex;flex-direction:column;gap:14px}
-.vimg{border:0;padding:0;border-radius:8px;overflow:hidden;background:var(--deep);cursor:zoom-in;display:block;width:100%}
+.vlist button:hover{background:var(--paper)}.vlist button[aria-selected=true]{background:var(--paper);box-shadow:inset 3px 0 0 var(--lime)}
+.vlist small{display:block;font-size:13px;font-weight:600;color:var(--limeInk)}.vlist b{display:block;font:700 19px/1.15 var(--cond);margin-top:2px}
+.vstage{padding:18px;display:flex;flex-direction:column;gap:0}
+.vimg{border:0;padding:0;border-radius:6px 6px 0 0;overflow:hidden;background:#0b1430;cursor:zoom-in;display:block;width:100%}
 .vimg img{width:100%;aspect-ratio:16/9.1;object-fit:contain;background:#0b1430}
-.vtabs{display:flex;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--line)}
-.vtabs button{border:0;background:none;padding:10px 14px 9px;font-size:14.5px;cursor:pointer;border-bottom:3px solid transparent;color:var(--mut)}
-.vtabs button[aria-selected=true]{border-bottom-color:var(--blueInk);color:var(--ink);font-weight:600}
-.vtxt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 28px}
-.vtxt p{margin:0}
+.vstage .ptabs{margin:0;border-radius:0 0 6px 6px}
+.vtxt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 28px;margin-top:16px}.vtxt p{margin:0}
 .vtxt .chips{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
-@media(max-width:860px){.vw{grid-template-columns:1fr}.vlist{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scroll-snap-type:x mandatory}.vlist button{flex:none;width:auto;max-width:220px;scroll-snap-align:start}.vtxt{grid-template-columns:1fr}}
+@media(max-width:860px){.vw{grid-template-columns:1fr}.vlist{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scroll-snap-type:x mandatory}.vlist button{flex:none;width:auto;max-width:220px;scroll-snap-align:start}.vlist button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--lime)}.vtxt{grid-template-columns:1fr}}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:36px;border-top:1px solid var(--line)}
-.mi{padding:22px 0;border-bottom:1px solid var(--line)}
-.mi small{font-size:13.5px;font-weight:600;color:var(--limeInk)}
+.mi{padding:22px 0;border-bottom:1px solid var(--line)}.mi small{font-size:13.5px;font-weight:600;color:var(--limeInk)}
 .mi h4{font:700 22px/1.15 var(--cond);margin:4px 0 8px}.mi p{margin:0;color:var(--mut);font-size:16px}
 @media(max-width:760px){.more{grid-template-columns:1fr}}
-/* skills */
-.skt{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.skt th,.skt td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line);font-size:15.5px}
-.skt thead th{font-size:14px;font-weight:600;color:var(--mut);background:var(--bg)}
-.skt tbody tr:last-child td{border-bottom:0}
-.skt td:first-child{font:700 19px/1.2 var(--cond);width:22%}
-.skt td:nth-child(2){width:42%}
-.ev{display:flex;flex-wrap:wrap;gap:6px}
-.ev a{font-size:14px;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--blueInk);text-decoration:none;font-weight:500}
-.ev a:hover{background:var(--blue);color:#fff}
-.ev em{font-style:normal;font-size:14px;color:var(--mut)}
-.trio{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;margin-top:22px}
-.box h3+ul{margin-bottom:0}.box .sub{margin-top:18px}
+/* skills matrix (matrice de polyvalence) */
+.mx{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.mtx{border-collapse:separate;border-spacing:0;width:100%;min-width:860px;font-size:15px}
+.mtx th,.mtx td{border-bottom:1px solid var(--line);padding:0}
+.mtx thead th{vertical-align:bottom;padding:14px 6px 12px;background:var(--bg);font-weight:500;text-align:center}
+.mtx thead th:first-child{text-align:left;padding-left:18px;font-size:14px;color:var(--mut);font-weight:600}
+.mtx thead a{display:block;text-decoration:none;border-radius:6px;padding:4px 2px}.mtx thead a:hover{background:var(--tint)}
+.mtx thead small{display:block;font-size:12px;font-weight:600;color:var(--limeInk)}
+.mtx thead b{display:block;font:700 16px/1.1 var(--cond)}
+.mtx thead em{display:block;font-style:normal;font-size:12.5px;color:var(--mut)}
+.mtx tbody th{position:sticky;left:0;z-index:1;background:var(--paper);text-align:left;font-weight:500;padding:10px 14px 10px 18px;min-width:230px;max-width:280px}
+.mtx tr.g th{background:var(--tint);color:var(--blueInk);font:700 15px var(--cond);letter-spacing:.02em;padding:7px 18px}
+.mtx td{text-align:center;width:10%}
+.mtx td.on{background:light-dark(rgba(166,200,46,.1),rgba(166,200,46,.08))}
+.dot{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px #0f1f4d;vertical-align:middle}
+:root[data-theme=dark] .dot{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--lime)}
+.mtx tbody tr:hover td,.mtx tbody tr:hover th{background-color:var(--tint)}
+.mxf{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:12px;font-size:14.5px;color:var(--mut)}
+.mxf .dot{width:14px;height:14px;margin-right:8px}
+.trio{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;margin-top:26px}
 .box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
-.box h3{font-size:22px;margin-bottom:6px}
-.box ul{list-style:none;margin:0;padding:0}
-.box li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}.box li:last-child{border:0;padding-bottom:0}
+.box h3{font-size:22px;margin-bottom:6px}.box h3.sub{margin-top:18px}
+.box ul{list-style:none;margin:0;padding:0}.box li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}.box li:last-child{border:0;padding-bottom:0}
 .box li span{display:block;color:var(--mut);font-size:14.5px}
 @media(max-width:900px){.trio{grid-template-columns:1fr}}
 /* profile */
@@ -204,35 +239,34 @@ header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 .facts div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px}
 .facts div:last-child{border:0}.facts dt{color:var(--mut)}.facts dd{margin:0;font-weight:600;text-align:right}
 @media(max-width:860px){.prof{grid-template-columns:1fr}}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:56px 0 0;position:relative;counter-reset:s}
-.steps::before{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:var(--line)}
-.st{position:relative;padding-right:24px}
-.st i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font:700 15px var(--cond);font-style:normal;box-shadow:0 0 0 5px var(--bg)}
-.st h4{font:700 22px var(--cond);margin:16px 0 6px}.st p{color:var(--mut);font-size:16px;margin:0}
-@media(max-width:820px){.steps{grid-template-columns:1fr 1fr;row-gap:30px}.steps::before{display:none}}
-@media(max-width:460px){.steps{grid-template-columns:1fr}}
-.tl{margin-top:64px}
-.tl h3{font-size:28px;margin-bottom:8px}
-.ti{display:grid;grid-template-columns:190px 22px minmax(0,1fr);gap:0 18px;position:relative}
+.loop{margin-top:56px}
+.loop h3{font-size:28px;margin-bottom:18px}
+.loop .nodes{max-width:none}
+.loop .nodes{align-items:stretch}.loop .cn{align-self:center}
+.ret{position:relative;height:34px;margin:0 calc(12.5% - 20px);border:2px solid var(--ink);border-top:0;border-radius:0 0 8px 8px}
+.ret::before{content:"";position:absolute;left:-8px;top:-2px;border-bottom:12px solid var(--ink);border-left:7px solid transparent;border-right:7px solid transparent}
+.ret span{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);background:var(--bg);padding:0 10px;font-size:14px;color:var(--mut);white-space:nowrap}
+.alt .ret span{background:light-dark(#e8ecf4,#0d1530)}
+@media(max-width:700px){.mtx tbody th{min-width:150px;max-width:170px;font-size:14px;padding:9px 10px 9px 14px}.mtx tr.g th{padding:7px 14px}}
+@media(max-width:1100px){.ret{display:none}.loop .nodes{max-width:560px}}
+.tl{margin-top:64px}.tl h3{font-size:28px;margin-bottom:8px}
+.ti{display:grid;grid-template-columns:190px 22px minmax(0,1fr);gap:0 18px}
 .ti time{font:600 19px/1.3 var(--cond);padding-top:18px;color:var(--blueInk);white-space:nowrap}
-.ti .dot{position:relative}
-.ti .dot::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:var(--line)}
-.ti .dot::after{content:"";position:absolute;left:3px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
-.ti.edu .dot::after{border-color:var(--mut)}
-.ti.next .dot::after{background:var(--lime);border-color:var(--lime)}
-.ti.next .dot::before{background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 11px)}
-.ti:first-of-type .dot::before{top:22px}.ti:last-of-type .dot::before{bottom:auto;height:30px}
-.ti .tx{padding:16px 0 22px;border-bottom:1px solid var(--line)}
-.ti:last-of-type .tx{border:0}
-.ti h4{font:600 17.5px/1.35 var(--sans)}
-.ti .wh{color:var(--mut);font-size:15.5px;margin:3px 0 6px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-.ti p{margin:0;font-size:16px}
-@media(max-width:640px){.ti{grid-template-columns:22px minmax(0,1fr);gap:0 14px}.ti time{grid-column:2;padding-top:14px}.ti .dot{grid-row:1/3;grid-column:1}.ti .tx{grid-column:2;padding-top:2px}}
+.ti .dot2{position:relative}
+.ti .dot2::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:var(--line)}
+.ti .dot2::after{content:"";position:absolute;left:3px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.ti.edu .dot2::after{border-color:var(--mut)}
+.ti.next .dot2::after{background:var(--lime);border-color:var(--lime)}
+.ti.next .dot2::before{background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 11px)}
+.ti:first-of-type .dot2::before{top:22px}.ti:last-of-type .dot2::before{bottom:auto;height:30px}
+.ti .tx{padding:16px 0 22px;border-bottom:1px solid var(--line)}.ti:last-of-type .tx{border:0}
+.ti h4{font:600 17.5px/1.35 var(--sans)}.ti .wh{color:var(--mut);font-size:15.5px;margin:3px 0 6px}.ti p{margin:0;font-size:16px}
+@media(max-width:640px){.ti{grid-template-columns:22px minmax(0,1fr);gap:0 14px}.ti time{grid-column:2;padding-top:14px}.ti .dot2{grid-row:1/3;grid-column:1}.ti .tx{grid-column:2;padding-top:2px}}
 /* contact */
-.contact{background:var(--blue);color:var(--on)}
+.contact{background:var(--blue);color:var(--on);position:relative;overflow:hidden}
 .cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
-.contact h2{font-size:clamp(36px,4.6vw,58px);color:#fff}
-.contact .lead{color:var(--onm)}
+.contact h2{font-size:clamp(36px,4.6vw,58px);color:#fff}.contact .lead{color:var(--onm)}
+.contact .kz{width:136px;height:136px;font-size:19px;margin-bottom:22px;text-align:center}
 .cbox{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:6px 22px}
 .cbox a,.cbox button{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;border:0;border-bottom:1px solid rgba(255,255,255,.16);background:none;color:var(--on);font:500 17px var(--sans);text-decoration:none;cursor:pointer;text-align:left;overflow-wrap:anywhere}
 .cbox>:last-child{border-bottom:0}.cbox a:hover,.cbox button:hover{color:var(--lime)}
@@ -240,7 +274,7 @@ header{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--on)}
 @media(max-width:860px){.cgrid{grid-template-columns:1fr}}
 footer{background:var(--deep);color:var(--onm);font-size:14.5px;padding:24px max(5vw,18px)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
-/* dialogs */
+/* lightbox */
 dialog{border:0;padding:0;background:var(--paper);color:var(--ink)}
 dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 #lb{width:min(1380px,96vw);height:min(94vh,1000px);max-width:none;max-height:none;border-radius:14px;overflow:hidden;background:#081028;color:var(--on)}
@@ -253,14 +287,17 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 .stage img{max-height:calc(min(94vh,1000px) - 150px);width:auto;max-width:100%;border-radius:6px}
 .stage.z{place-items:start;cursor:zoom-out}.stage.z img{max-width:none;max-height:none;width:200%}
 .lbf{display:flex;gap:14px;align-items:center;padding:12px 16px;border-top:1px solid rgba(255,255,255,.1)}
-.lbf p{margin:0;flex:1;font-size:15px;color:var(--onm);max-height:4.8em;overflow:auto}
-.lbf small{color:var(--onm);white-space:nowrap}
-@media(max-width:700px){.skt thead{display:none}.skt,.skt tbody,.skt tr{display:block;width:100%}.skt tr{padding:8px 0;border-bottom:1px solid var(--line)}.skt tbody tr:last-child{border:0}.skt td{display:block;width:auto!important;border:0;padding:6px 16px}.skt td::before{content:attr(data-l);display:block;font:600 13px var(--sans);color:var(--mut);margin-bottom:2px}.skt td:first-child::before{display:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .name b{transform:none}.js .pic,.js .info,.js .res,.js .avail{opacity:1;transform:none}.js .bars:not(.go) .bar i{transform:none}}
+.lbf p{margin:0;flex:1;font-size:15px;color:var(--onm);max-height:4.8em;overflow:auto}.lbf small{color:var(--onm);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .name b{transform:none}.js .pic,.js .info,.js .res,.js .avail{opacity:1;transform:none}.js .bgmap .dr>*{stroke-dashoffset:0}.js .bars:not(.go) .bar i{transform:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="kzs" viewBox="0 0 100 100"><polygon points="49.0,3.5 58.6,17.8 72.2,8.2 72.0,22.4 87.5,20.9 80.6,36.6 98.5,43.7 83.9,52.6 95.8,68.2 78.4,70.0 78.6,86.2 64.6,81.0 63.0,94.5 50.8,86.7 40.3,97.0 33.4,80.4 19.2,84.4 23.1,70.7 5.2,65.9 14.7,55.1 3.3,44.6 16.7,36.0 9.7,24.0 25.6,22.3 29.3,7.8 43.9,17.0"/></symbol>
+ <symbol id="zzs" viewBox="0 0 50 20"><path d="M1 13 L18 5 L22 14 L40 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M36 2 L48 6 L39 15 Z" fill="currentColor"/></symbol>
+ <symbol id="tris" viewBox="0 0 34 30"><path d="M17 2 32 28H2Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M17 12v10" stroke="currentColor" stroke-width="2.6"/></symbol>
+</svg>
 <header>
  <nav class="nav" aria-label="Navigation">
   <a class="logo" href="#top"><b>ML</b><span>Mounir Lahnine</span></a>
@@ -275,6 +312,24 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 
 <main id="top">
 <section class="hero" aria-labelledby="hName">
+ <svg class="bgmap" viewBox="0 0 1400 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g class="dr">
+   <rect x="590" y="44" width="250" height="64" pathLength="1"/><line x1="590" y1="72" x2="840" y2="72" pathLength="1"/>
+   <path d="M640 108 L606 150 L632 156 L594 206" pathLength="1"/><path d="M790 108 L826 150 L800 156 L858 206" pathLength="1"/>
+   <rect x="110" y="236" width="210" height="96" pathLength="1"/><line x1="110" y1="268" x2="320" y2="268" pathLength="1"/>
+   <rect x="110" y="332" width="210" height="72" pathLength="1"/><line x1="110" y1="356" x2="320" y2="356" pathLength="1"/><line x1="110" y1="380" x2="320" y2="380" pathLength="1"/>
+   <rect x="470" y="236" width="210" height="96" pathLength="1"/><line x1="470" y1="268" x2="680" y2="268" pathLength="1"/>
+   <rect x="470" y="332" width="210" height="72" pathLength="1"/><line x1="470" y1="356" x2="680" y2="356" pathLength="1"/><line x1="470" y1="380" x2="680" y2="380" pathLength="1"/>
+   <rect x="830" y="236" width="210" height="96" pathLength="1"/><line x1="830" y1="268" x2="1040" y2="268" pathLength="1"/>
+   <rect x="830" y="332" width="210" height="72" pathLength="1"/><line x1="830" y1="356" x2="1040" y2="356" pathLength="1"/><line x1="830" y1="380" x2="1040" y2="380" pathLength="1"/>
+   <rect x="1190" y="236" width="180" height="96" pathLength="1"/><line x1="1190" y1="268" x2="1370" y2="268" pathLength="1"/>
+   <path d="M334 278 h96 v-10 l26 22 l-26 22 v-10 h-96 z" pathLength="1"/><path d="M694 278 h96 v-10 l26 22 l-26 22 v-10 h-96 z" pathLength="1"/><path d="M1054 278 h96 v-10 l26 22 l-26 22 v-10 h-96 z" pathLength="1"/>
+   <path d="M376 236 l20 -34 l20 34 z" pathLength="1"/><path d="M736 236 l20 -34 l20 34 z" pathLength="1"/><path d="M1096 236 l20 -34 l20 34 z" pathLength="1"/>
+   <path d="M90 650 H340 V700 H460 V650 H700 V700 H820 V650 H1060 V700 H1180 V650 H1380" pathLength="1"/>
+   <polygon class="kzb" transform="translate(966 150) scale(.9)" points="49.0,3.5 58.6,17.8 72.2,8.2 72.0,22.4 87.5,20.9 80.6,36.6 98.5,43.7 83.9,52.6 95.8,68.2 78.4,70.0 78.6,86.2 64.6,81.0 63.0,94.5 50.8,86.7 40.3,97.0 33.4,80.4 19.2,84.4 23.1,70.7 5.2,65.9 14.7,55.1 3.3,44.6 16.7,36.0 9.7,24.0 25.6,22.3 29.3,7.8 43.9,17.0" pathLength="1"/>
+  </g>
+  <text x="128" y="374">C/T</text><text x="488" y="374">C/T</text><text x="848" y="374">C/T</text><text x="1210" y="690">L/T</text>
+ </svg>
  <div class="hin">
   <!-- À CONFIRMER : dates et durée du PFE, mobilité géographique (à ajouter dans la mention ci-dessous) -->
   <p class="avail"><i></i><span data-t="avail">Disponible pour un stage PFE</span></p>
@@ -292,10 +347,10 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
     <a href="mailto:lahninemounir212@gmail.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>lahninemounir212@gmail.com</a>
    </div>
   </div>
-  <aside class="res" aria-label="Résultats">
-   <div class="r"><strong id="cnt">92 %</strong><p data-t="r1">accuracy du modèle qui classe automatiquement les causes d'arrêt de production</p><span class="src"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h18M5 21V10l5 3v-3l5 3V5h4v16"/></svg><span data-t="r1s">Ciments du Maroc, 2026</span></span></div>
-   <div class="r"><strong>55 → 20 min</strong><p data-t="r2">par remarque technique après automatisation de la saisie, soit −64 %</p><span class="src"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h18M5 21V10l5 3v-3l5 3V5h4v16"/></svg><span data-t="r2s">SRM Marrakech-Safi, 2025</span></span></div>
-  </aside>
+  <div class="res">
+   <div class="db"><h2 data-t="r1h">Ciments du Maroc, 2026</h2><strong id="cnt">92 %</strong><p data-t="r1">accuracy du modèle qui classe automatiquement les causes d'arrêt</p><span class="kz"><svg aria-hidden="true"><use href="#kzs"/></svg></span></div>
+   <div class="db"><h2 data-t="r2h">SRM Marrakech-Safi, 2025</h2><strong>55 → 20 min</strong><p data-t="r2">par remarque technique, après automatisation de la saisie (−64 %)</p><span class="kz"><svg aria-hidden="true"><use href="#kzs"/></svg></span></div>
+  </div>
  </div>
 </section>
 
@@ -305,19 +360,19 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
    <div><h2 data-t="h1">Deux stages, deux problèmes de terrain, deux gains mesurés.</h2><p class="lead" data-t="l1"></p></div>
    <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-t="conf"></span></p>
   </div>
-  <div class="a3s" id="a3s"></div>
+  <div class="cases" id="cases"></div>
  </div>
 </section>
 
 <section class="band alt" id="projets">
  <div class="wrap">
-  <div class="sh">
-   <h2 data-t="h2">Quatre tableaux de bord Power BI et deux autres projets.</h2>
-   <p class="lead" data-t="l2"></p>
-  </div>
-  <div class="vw">
-   <div class="vlist" id="vlist" role="tablist" aria-label="Projets"></div>
-   <div class="vstage" id="vstage" role="tabpanel"></div>
+  <div class="sh"><h2 data-t="h2">Quatre tableaux de bord Power BI et deux autres projets.</h2><p class="lead" data-t="l2"></p></div>
+  <div class="app">
+   <div class="appbar" aria-hidden="true"><i></i><i></i><i></i><span data-t="appT">Projets académiques — ESITH</span></div>
+   <div class="vw">
+    <div class="vlist" id="vlist" role="tablist" aria-label="Projets"></div>
+    <div class="vstage" id="vstage" role="tabpanel"></div>
+   </div>
   </div>
   <div class="more" id="more"></div>
  </div>
@@ -325,11 +380,9 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 
 <section class="band" id="competences">
  <div class="wrap">
-  <div class="sh">
-   <h2 data-t="h3">Chaque compétence, avec l'endroit où je l'ai mise en pratique.</h2>
-   <p class="lead" data-t="l3"></p>
-  </div>
-  <table class="skt stack" id="skt"></table>
+  <div class="sh"><h2 data-t="h3">Chaque compétence, avec l'endroit où je l'ai appliquée.</h2><p class="lead" data-t="l3"></p></div>
+  <div class="mx" tabindex="0" role="region" aria-labelledby="mxcap"><table class="mtx" id="mtx"></table></div>
+  <div class="mxf"><span id="mxcap"><span class="dot" aria-hidden="true"></span><span data-t="leg">appliqué dans ce stage ou ce projet</span></span><span><b data-t="alsoT">Pratiqué aussi en formation :</b> <span data-t="alsoL"></span></span></div>
   <div class="trio">
    <div class="box"><h3 data-t="cert">Certifications</h3><ul id="certs"></ul></div>
    <div class="box"><h3 data-t="langs">Langues</h3><ul id="langs"></ul><h3 class="sub" data-t="soft">Savoir-être</h3><ul id="soft"></ul></div>
@@ -343,22 +396,22 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
    <div class="txt"><h2 data-t="h4" style="margin-bottom:22px">Partir du terrain, finir sur une décision.</h2><p data-t="a1"></p><p data-t="a2"></p><p data-t="a3"></p></div>
    <dl class="facts" id="facts"></dl>
   </div>
-  <div class="steps" id="steps"></div>
+  <div class="loop"><h3 data-t="h4b">Ma démarche, en boucle</h3><div class="nodes" id="steps"></div><div class="ret" aria-hidden="true"><span data-t="ret">boucle d'amélioration continue</span></div></div>
   <div class="tl"><h3 data-t="h5">Parcours</h3><div id="tl"></div></div>
  </div>
 </section>
 
 <section class="band contact" id="contact">
  <div class="wrap cgrid">
-  <div><h2 data-t="h6">Vous recrutez un stagiaire PFE en performance industrielle ou en data ?</h2><p class="lead" data-t="l6"></p></div>
+  <div><span class="kz" aria-hidden="true"><svg><use href="#kzs"/></svg><i data-t="kzc">Disponible</i></span><h2 data-t="h6">Vous recrutez un stagiaire PFE en performance industrielle ou en data ?</h2><p class="lead" data-t="l6"></p></div>
   <div>
    <div class="cbox">
     <a href="mailto:lahninemounir212@gmail.com?subject=Stage%20PFE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>lahninemounir212@gmail.com</a>
     <a href="tel:+212699891468"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+212 699 89 14 68</a>
     <a href="https://www.linkedin.com/in/mounir-lahnine-ba887b38b/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM10 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>linkedin.com/in/mounir-lahnine</a>
-    <button type="button" id="copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg><span data-t="c1">Copier l'adresse email</span></button>
     <a href="cv/Mounir_Lahnine_CV.pdf" download data-dl><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="b4">Télécharger mon CV (PDF)</span></a>
     <button type="button" data-cv><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6"/></svg><span data-t="b2">Voir mon CV</span></button>
+    <button type="button" id="copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg><span data-t="c1">Copier l'adresse email</span></button>
    </div>
    <p class="copied" id="copied" aria-live="polite"></p>
   </div>
@@ -381,73 +434,65 @@ dialog::backdrop{background:rgba(6,12,32,.86);backdrop-filter:blur(4px)}
 
 <script>
 {
-/* =====================================================================
-   CONTENT — edit here. Company names are set once, below.
-   ===================================================================== */
-const ORG={cim:{fr:'Ciments du Maroc — usine de M’zoudia (Heidelberg Materials), Marrakech',en:'Ciments du Maroc — M’zoudia plant (Heidelberg Materials), Marrakech'},eau:{fr:'SRM Marrakech-Safi (Société Régionale Multiservices)',en:'SRM Marrakech-Safi (Regional Multi-Service Company)'}};
+/* ============== CONTENT — edit here ============== */
+const KZ='<svg aria-hidden="true"><use href="#kzs"/></svg>';
 const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+const ORG={cim:{fr:'Ciments du Maroc — usine de M’zoudia (Heidelberg Materials), Marrakech',en:'Ciments du Maroc — M’zoudia plant (Heidelberg Materials), Marrakech'},eau:{fr:'SRM Marrakech-Safi (Société Régionale Multiservices)',en:'SRM Marrakech-Safi (Regional Multi-Service Company)'}};
 
 const T={fr:{n1:'Expériences',n2:'Projets',n3:'Compétences',n4:'Profil',n5:'Contact',avail:'Disponible pour un stage PFE',
 role:'Élève ingénieur en génie industriel, option Business & Data Management, ESITH Casablanca',
 intro:"Je relie le terrain et la donnée : je fiabilise les historiques de production, je construis des tableaux de bord Power BI et des modèles Python, et j'automatise les tâches répétitives. Je cherche un PFE en performance industrielle, Business Intelligence ou transformation digitale.",
-b1:'Voir mes expériences',b2:'Voir mon CV',b3:'Télécharger mon CV',b4:'Télécharger mon CV (PDF)',sP:'Problème',sD:'Ce que j’ai fait',sR:'Résultat',
-r1:"accuracy du modèle qui classe automatiquement les causes d'arrêt de production",r1s:'Ciments du Maroc, 2026',
-r2:'par remarque technique après automatisation de la saisie, soit −64 %',r2s:'SRM Marrakech-Safi, 2025',
+b1:'Voir mes expériences',b2:'Voir mon CV',b3:'Télécharger mon CV',b4:'Télécharger mon CV (PDF)',
+r1h:'Ciments du Maroc, 2026',r1:"accuracy du modèle qui classe automatiquement les causes d'arrêt",r2h:'SRM Marrakech-Safi, 2025',r2:'par remarque technique, après automatisation de la saisie (−64 %)',
 h1:'Deux stages, deux problèmes de terrain, deux gains mesurés.',
-l1:'Chaque mission est présentée comme un rapport A3, le format de résolution de problème du Lean : la situation et son analyse à gauche, la solution, les résultats et le suivi à droite.',
-conf:"Par confidentialité, les données de production des entreprises (valeurs, ateliers et équipements dans les dashboards) sont floutées. La démarche, mes livrables et mes résultats sont présentés tels quels.",
-plan:'Planifier : comprendre et analyser',dca:'Faire, vérifier, agir : réaliser et mesurer',tools:'Outils',
-h2:'Quatre tableaux de bord Power BI et deux autres projets.',
-l2:"Projets académiques réalisés à l'ESITH. Choisissez un projet, parcourez ses pages comme dans Power BI, puis cliquez sur la capture pour l'ouvrir en plein écran.",
-open:'Cliquer pour agrandir',
-h3:"Chaque compétence, avec l'endroit où je l'ai mise en pratique.",
-l3:'Cliquez sur une mission ou un projet pour voir la preuve.',
-thD:'Domaine',thT:'Outils et méthodes',thE:'Mis en pratique',cvOnly:'Formation et certifications',
+l1:"Chaque stage est dessiné comme une cartographie des flux (VSM), l'outil du Lean : ce qui se passait, ce que j'ai construit et le gain mesuré, signalé par un éclair kaizen. La démarche complète, au format A3, est juste en dessous.",
+conf:"Par confidentialité, les données de production de Ciments du Maroc (valeurs, ateliers et équipements) sont floutées dans les captures. La démarche, mes livrables et mes résultats sont présentés tels quels.",
+sP:'Problème',sD:'Ce que j’ai fait',sR:'Résultat',deliv:'Livrables',res:'Résultats',
+a3o:'Lire la démarche complète, au format A3',plan:'Planifier : comprendre et analyser',dca:'Faire, vérifier, agir : réaliser et mesurer',tools:'Outils',blur:'Données floutées',
+legPush:'flux poussé',legInfo:'flux d’information',legInv:'stock',legKz:'amélioration',
+h2:'Quatre tableaux de bord Power BI et deux autres projets.',appT:'Projets académiques — ESITH',
+l2:"Projets académiques réalisés à l'ESITH. Choisissez un projet, parcourez ses pages comme dans Power BI, puis cliquez sur la capture pour l'ouvrir en plein écran.",open:'Cliquer pour agrandir',
+h3:"Chaque compétence, avec l'endroit où je l'ai appliquée.",
+l3:"Présentée comme une matrice de polyvalence d'atelier : une ligne par compétence, une colonne par stage ou projet. Cliquez sur une colonne pour voir la preuve.",
+leg:'appliqué dans ce stage ou ce projet',alsoT:'Pratiqué aussi en formation :',alsoL:'SQL, Excel avancé, n8n (workflows), Odoo (ERP), CATIA V5, SCADA / DCS.',mxCorner:'Compétence',stage:'Stage',proj:'Projet',
 cert:'Certifications',langs:'Langues',soft:'Savoir-être',
-h4:'Partir du terrain, finir sur une décision.',
+h4:'Partir du terrain, finir sur une décision.',h4b:'Ma démarche, en boucle',ret:"boucle d'amélioration continue",
 a1:"Élève ingénieur en génie industriel, option Business & Data Management, à l'ESITH Casablanca, après deux années de classes préparatoires TSI. Je combine les méthodes de l'ingénieur industriel (performance, maintenance, qualité, supply chain) et les outils de la donnée : Power BI, Python, SQL.",
 a2:"En stage, j'ai rendu exploitable l'historique des arrêts de l'usine de M’zoudia de Ciments du Maroc et automatisé la classification de leurs causes. Un an plus tôt, à la SRM Marrakech-Safi, j'avais remplacé une saisie manuelle par une application web.",
 a3:"Ma façon de travailler : comprendre le processus, fiabiliser la donnée, puis livrer aux équipes des indicateurs qui servent vraiment l'amélioration continue.",
-h5:'Parcours',
-h6:'Vous recrutez un stagiaire PFE en performance industrielle ou en data ?',
-l6:'Je réponds rapidement par email ou par téléphone. Mon CV est disponible en PDF sur demande.',
+h5:'Parcours',kzc:'Disponible',
+h6:'Vous recrutez un stagiaire PFE en performance industrielle ou en data ?',l6:'Je réponds rapidement par email ou par téléphone. Mon CV est disponible en PDF.',
 c1:"Copier l'adresse email",copied:'Adresse copiée.',copyFail:"Copie impossible ici : sélectionnez l'adresse ci-dessus.",
-foot:"Données de production des entreprises floutées par confidentialité.",close:'Fermer',
-cvT:'CV — Mounir Lahnine',cvD:"CV au format A4. Disponible en PDF sur demande.",
-conf2:'Nom confidentiel',blur:'Données floutées',logo:'Logo masqué'},
+foot:'Données de production des entreprises floutées par confidentialité.',close:'Fermer',cvT:'CV — Mounir Lahnine',cvD:'CV au format A4.'},
 en:{n1:'Experience',n2:'Projects',n3:'Skills',n4:'Profile',n5:'Contact',avail:'Available for a final-year internship',
 role:'Industrial engineering student, Business & Data Management track, ESITH Casablanca',
 intro:"I connect the shop floor with data: I make production histories reliable, build Power BI dashboards and Python models, and automate repetitive tasks. I am looking for a final-year internship (PFE) in industrial performance, Business Intelligence or digital transformation.",
-b1:'See my experience',b2:'View my CV',b3:'Download my CV',b4:'Download my CV (PDF)',sP:'Problem',sD:'What I did',sR:'Result',
-r1:'accuracy of the model that automatically classifies production downtime causes',r1s:'Ciments du Maroc, 2026',
-r2:'per technical remark after automating data entry, a 64% cut',r2s:'SRM Marrakech-Safi, 2025',
+b1:'See my experience',b2:'View my CV',b3:'Download my CV',b4:'Download my CV (PDF)',
+r1h:'Ciments du Maroc, 2026',r1:'accuracy of the model that automatically classifies downtime causes',r2h:'SRM Marrakech-Safi, 2025',r2:'per technical remark after automating data entry (−64%)',
 h1:'Two internships, two shop-floor problems, two measured gains.',
-l1:'Each assignment is laid out as an A3 report, the Lean problem-solving format: the situation and its analysis on the left, the solution, results and follow-up on the right.',
-conf:"For confidentiality, the companies' production data (values, workshops and equipment in the dashboards) is blurred. My approach, deliverables and results are shown as they are.",
-plan:'Plan: understand and analyse',dca:'Do, check, act: deliver and measure',tools:'Tools',
-h2:'Four Power BI dashboards and two other projects.',
-l2:'Academic projects built at ESITH. Pick a project, browse its pages as you would in Power BI, then click the screenshot to open it full screen.',
-open:'Click to enlarge',
-h3:'Every skill, with the place I put it into practice.',
-l3:'Click an internship or a project to see the evidence.',
-thD:'Area',thT:'Tools and methods',thE:'Put into practice',cvOnly:'Coursework and certifications',
+l1:'Each internship is drawn as a value stream map (VSM), the Lean tool: what was happening, what I built and the measured gain, marked with a kaizen burst. The full approach, in A3 format, sits just below.',
+conf:"For confidentiality, Ciments du Maroc's production data (values, workshops and equipment) is blurred in the screenshots. My approach, deliverables and results are shown as they are.",
+sP:'Problem',sD:'What I did',sR:'Result',deliv:'Deliverables',res:'Results',
+a3o:'Read the full approach, in A3 format',plan:'Plan: understand and analyse',dca:'Do, check, act: deliver and measure',tools:'Tools',blur:'Data blurred',
+legPush:'push flow',legInfo:'information flow',legInv:'inventory',legKz:'improvement',
+h2:'Four Power BI dashboards and two other projects.',appT:'Academic projects — ESITH',
+l2:'Academic projects built at ESITH. Pick a project, browse its pages as you would in Power BI, then click the screenshot to open it full screen.',open:'Click to enlarge',
+h3:'Every skill, with the place I applied it.',
+l3:'Laid out as a shop-floor skills matrix: one row per skill, one column per internship or project. Click a column to see the evidence.',
+leg:'applied in this internship or project',alsoT:'Also practised in coursework:',alsoL:'SQL, advanced Excel, n8n (workflows), Odoo (ERP), CATIA V5, SCADA / DCS.',mxCorner:'Skill',stage:'Internship',proj:'Project',
 cert:'Certifications',langs:'Languages',soft:'Soft skills',
-h4:'Start on the shop floor, end with a decision.',
+h4:'Start on the shop floor, end with a decision.',h4b:'My approach, as a loop',ret:'continuous-improvement loop',
 a1:"I am an industrial engineering student on the Business & Data Management track at ESITH Casablanca, after two years of TSI preparatory classes. I combine industrial engineering methods (performance, maintenance, quality, supply chain) with data tools: Power BI, Python and SQL.",
 a2:"During my internship, I turned the downtime history of Ciments du Maroc’s M’zoudia plant into something usable and automated the classification of its causes. A year earlier, at SRM Marrakech-Safi, I replaced a manual data-entry task with a web application.",
 a3:"How I work: understand the process, make the data reliable, then give teams indicators that genuinely support continuous improvement.",
-h5:'Background',
-h6:'Hiring a final-year intern in industrial performance or data?',
-l6:'I reply quickly by email or phone. My CV is available as a PDF on request.',
+h5:'Background',kzc:'Available',
+h6:'Hiring a final-year intern in industrial performance or data?',l6:'I reply quickly by email or phone. My CV is available as a PDF.',
 c1:'Copy email address',copied:'Address copied.',copyFail:'Copy is not available here: select the address above.',
-foot:'Company production data blurred for confidentiality.',close:'Close',
-cvT:'CV — Mounir Lahnine',cvD:'A4 CV. PDF available on request.',
-conf2:'Confidential name',blur:'Data blurred',logo:'Logo masked'}};
+foot:'Company production data blurred for confidentiality.',close:'Close',cvT:'CV — Mounir Lahnine',cvD:'A4 CV.'}};
 
-/* images: id → size and caption */
 const IMG={
 'cim-overview':{w:1800,h:1015,fr:['Vue d’ensemble','KPI d’arrêts (nombre, durée totale, MTTR, atelier le plus touché) et Pareto des durées par équipement, avec filtres par mois et par atelier. Données floutées.'],en:['Overview','Downtime KPIs (count, total duration, MTTR, most affected workshop) and a Pareto of duration by equipment, with month and workshop filters. Data blurred.']},
-'cim-types':{w:1800,h:1023,fr:['Répartition par type d’arrêt','Process, mécanique, électrique, autre / non renseigné. Valeurs floutées.'],en:['Breakdown by downtime type','Process, mechanical, electrical, other / not specified. Values blurred.']},
+'cim-types':{w:1800,h:1023,fr:['Types d’arrêt','Répartition par type : process, mécanique, électrique, autre / non renseigné. Valeurs floutées.'],en:['Downtime types','Breakdown by type: process, mechanical, electrical, other / not specified. Values blurred.']},
 'cim-monthly':{w:1800,h:1028,fr:['Évolution mensuelle','Durée d’arrêt par mois et par atelier, pour repérer les pics. Ateliers et valeurs floutés.'],en:['Monthly trend','Downtime duration by month and workshop, to spot peaks. Workshops and values blurred.']},
 'cim-matrix':{w:1800,h:1027,fr:['Matrice atelier × mois','Classement des ateliers par mois et durée d’arrêt cumulée par atelier, pour prioriser les actions. Données floutées.'],en:['Workshop × month matrix','Workshop ranking by month and cumulative downtime per workshop, to prioritise actions. Data blurred.']},
 'app-eau':{w:1188,h:718,fr:['Application web « Avis Rokhas Eau »','Formulaire d’instruction développé pendant le stage. Aucune donnée de dossier affichée.'],en:['“Avis Rokhas Eau” web application','Review form built during the internship. No case data shown.']},
@@ -459,42 +504,69 @@ const IMG={
 'umnia':{w:1284,h:727,fr:['Umnia Bank — indicateurs bancaires','Bilan, résultat et trésorerie issus d’un rapport de communication financière ; LTAR et LDR calculés en DAX.'],en:['Umnia Bank — banking ratios','Balance sheet, income and cash data from a financial disclosure report; LTAR and LDR computed in DAX.']},
 'cv':{w:1241,h:1754,cv:1}};
 
-/* A3 sheets */
-const A3=[
-{id:'xp-cim',org:'cim',key:'92 %',keyEn:'92%',shots:['cim-overview','cim-types','cim-monthly','cim-matrix'],tools:['Power BI','Power Query','DAX','Python','Pandas','scikit-learn','TF-IDF','PDCA'],
-fr:{sum:['Six mois d’arrêts saisis en texte libre, difficiles à exploiter ; une grande part classée « autre / non renseigné ».','Un rapport Power BI de 4 pages et un modèle Python qui classe automatiquement les causes d’arrêt.','92 % d’accuracy (F1-macro 0,88), mesurés hors ligne, et un plan PDCA pour la suite.'],t:'Arrêts de production : un historique exploitable et des causes classées automatiquement',when:'juil. – sept. 2026',role:'Stage Data & performance industrielle',keyL:'accuracy du modèle de classification',
-P:[['Contexte',"<p>En cimenterie, chaque arrêt d'atelier (broyage, cuisson, convoyage) pèse directement sur la production. Les opérateurs décrivent chaque arrêt en texte libre.</p>"],
-['Situation initiale',"<p>Six mois d'historique en texte libre, difficiles à exploiter pour le pilotage, avec une part importante d'arrêts classés « autre / non renseigné ».</p>"],
-['Objectifs','<ul><li>Donner de la visibilité sur les arrêts : nombre, durée, MTTR.</li><li>Identifier les causes et les équipements critiques.</li><li>Classer automatiquement les descriptions d’arrêts.</li></ul>'],
-['Analyse','<ul><li>Nettoyage et structuration des données sous Power Query.</li><li>Modèle de données et mesures DAX : MTTR, Pareto, répartition par cause.</li><li>Étude de performance d’un broyeur : régressions, percentiles.</li></ul>']],
-D:[['Réalisation','<p>Un rapport Power BI de 4 pages et un pipeline de classification de texte en Python.</p>@SHOTS<div class="pipe"><span>Descriptions opérateurs</span><i>›</i><span>Nettoyage du texte</span><i>›</i><span>TF-IDF (1-2 grammes)</span><i>›</i><span>Régression logistique</span><i>›</i><span>7 classes de causes</span></div>'],
-['Résultats','<div class="mets"><div><b>92 %</b><small>accuracy</small></div><div><b>0,88</b><small>F1-macro</small></div><div><b>0,892 ± 0,040</b><small>validation croisée, 5 plis</small></div></div><p class="cav">Scores mesurés hors ligne sur l’historique ; ils ne garantissent pas les performances du modèle en production.</p>'],
-['Suivi','<p>Un plan d’amélioration continue (PDCA) pour fiabiliser les données et suivre les KPI.</p>']]},
-en:{sum:['Six months of stoppages recorded as free text, hard to use; a large share labelled “other / not specified”.','A 4-page Power BI report and a Python model that automatically classifies downtime causes.','92% accuracy (macro F1 0.88), measured offline, plus a PDCA plan for follow-up.'],t:'Production downtime: a usable history and automatically classified causes',when:'Jul – Sep 2026',role:'Data & industrial performance internship',keyL:'accuracy of the classification model',
-P:[['Background','<p>In a cement plant, every workshop stoppage (grinding, kiln, conveying) directly affects output. Operators describe each stoppage as free text.</p>'],
-['Current condition','<p>Six months of free-text history that was hard to use for performance management, with a large share of stoppages labelled “other / not specified”.</p>'],
-['Goals','<ul><li>Give visibility on stoppages: count, duration, MTTR.</li><li>Identify the main causes and critical equipment.</li><li>Automatically classify downtime descriptions.</li></ul>'],
-['Analysis','<ul><li>Data cleaning and structuring in Power Query.</li><li>Data model and DAX measures: MTTR, Pareto, breakdown by cause.</li><li>Performance study of a mill: regressions, percentiles.</li></ul>']],
-D:[['Delivery','<p>A 4-page Power BI report and a text-classification pipeline in Python.</p>@SHOTS<div class="pipe"><span>Operator descriptions</span><i>›</i><span>Text cleaning</span><i>›</i><span>TF-IDF (1-2 grams)</span><i>›</i><span>Logistic regression</span><i>›</i><span>7 cause classes</span></div>'],
-['Results','<div class="mets"><div><b>92%</b><small>accuracy</small></div><div><b>0.88</b><small>macro F1</small></div><div><b>0.892 ± 0.040</b><small>5-fold cross-validation</small></div></div><p class="cav">Scores measured offline on historical data; they do not guarantee the model’s performance in live production.</p>'],
-['Follow-up','<p>A continuous-improvement (PDCA) plan to make the data reliable and track the KPIs.</p>']]}},
-{id:'xp-eau',org:'eau',key:'−64 %',keyEn:'−64%',shots:['app-eau'],tools:['HTML','CSS','JavaScript','Rokhas.ma'],
-fr:{sum:['Des remarques techniques saisies à la main sur Rokhas.ma : 55 minutes chacune.','Une application web qui structure le formulaire et injecte les données automatiquement.','20 minutes par remarque : 35 minutes gagnées, soit −64 %.'],t:'Remarques techniques sur Rokhas.ma : de la saisie manuelle à l’injection automatique',when:'juil. 2025',role:'Stage génie industriel',keyL:'de temps de traitement par remarque',
-P:[['Contexte',"<p>Pour les demandes d'autorisation de construire, le service émet des remarques techniques « eau et assainissement », saisies sur Rokhas.ma, la plateforme nationale des autorisations d'urbanisme.</p>"],
-['Situation initiale','<p>Chaque remarque était saisie à la main, une par une : 55 minutes de traitement par remarque, mesurées sur le terrain.</p>'],
-['Objectifs','<ul><li>Identifier les étapes répétitives de la saisie.</li><li>Proposer une solution digitale simple à adopter.</li><li>Mesurer l’impact réel sur le temps de traitement.</li></ul>'],
-['Analyse','<ul><li>Observation du processus existant.</li><li>Chronométrage du traitement de chaque remarque.</li><li>Repérage des étapes répétitives de la saisie.</li></ul>']],
-D:[['Solution','<p>Une application web (HTML, CSS, JavaScript) : un formulaire structuré (numéro Rokhas, titre foncier, propriétaire, situation, consistance du projet) qui prépare les données et les injecte automatiquement.</p>@SHOTS'],
-['Résultats','@BARS<p class="cav">Temps mesuré à nouveau après la mise en place de l’application.</p>']]},
-en:{sum:['Technical remarks typed by hand into Rokhas.ma: 55 minutes each.','A web application that structures the form and enters the data automatically.','20 minutes per remark: 35 minutes saved, a 64% cut.'],t:'Technical remarks on Rokhas.ma: from manual entry to automatic injection',when:'Jul 2025',role:'Industrial engineering internship',keyL:'processing time per remark',
-P:[['Background','<p>For building-permit applications, the department issues water and sanitation technical remarks, entered on Rokhas.ma, Morocco’s national platform for planning permits.</p>'],
-['Current condition','<p>Each remark was typed by hand, one at a time: 55 minutes of processing per remark, measured on site.</p>'],
-['Goals','<ul><li>Identify the repetitive steps of data entry.</li><li>Propose a digital solution that is easy to adopt.</li><li>Measure the real impact on processing time.</li></ul>'],
-['Analysis','<ul><li>Observation of the existing process.</li><li>Timing of each remark’s processing.</li><li>Identification of the repetitive entry steps.</li></ul>']],
-D:[['Solution','<p>A web application (HTML, CSS, JavaScript): a structured form (Rokhas number, land title, owner, location, project description) that prepares the data and enters it automatically.</p>@SHOTS'],
-['Results','@BARS<p class="cav">Time measured again after the application was put in place.</p>']]}}];
+/* value stream maps: pb = process box, cn = connector (push | info, optional inventory) */
+const FLOW={
+cim:{fr:{rows:[{nodes:[
+ {pb:'Opérateurs',p:'Chaque arrêt décrit en texte libre'},
+ {cn:'info',inv:'6 mois d’historique'},
+ {pb:'Power Query',p:'Nettoyage et structuration des données'},
+ {cn:'info'},
+ {pb:'Modèle Python',p:'TF-IDF (1-2 grammes) et régression logistique',hi:1,kz:'92 %',dl:[['Classes','7'],['F1-macro','0,88']]},
+ {cn:'info'},
+ {pb:'Power BI',p:'4 pages : vue d’ensemble, types, mois, ateliers',hi:1,dl:[['Mesures','MTTR, Pareto']]},
+ {cn:'info'},
+ {pb:'Pilotage',p:'Plan PDCA : fiabiliser les données, suivre les KPI'}]}],cap:'Flux d’information : du texte libre saisi par les opérateurs à la décision.'},
+ en:{rows:[{nodes:[
+ {pb:'Operators',p:'Each stoppage described as free text'},
+ {cn:'info',inv:'6 months of history'},
+ {pb:'Power Query',p:'Data cleaning and structuring'},
+ {cn:'info'},
+ {pb:'Python model',p:'TF-IDF (1-2 grams) and logistic regression',hi:1,kz:'92%',dl:[['Classes','7'],['Macro F1','0.88']]},
+ {cn:'info'},
+ {pb:'Power BI',p:'4 pages: overview, types, months, workshops',hi:1,dl:[['Measures','MTTR, Pareto']]},
+ {cn:'info'},
+ {pb:'Management',p:'PDCA plan: reliable data, KPI follow-up'}]}],cap:'Information flow: from operators’ free text to a decision.'}},
+eau:{fr:{rows:[{lab:'Avant',nodes:[
+ {pb:'Demande d’autorisation',p:'Dossier déposé sur Rokhas.ma',same:1},{cn:'push'},
+ {pb:'Saisie de la remarque',p:'Manuelle, remarque par remarque',dl:[['C/T','55 min']]},{cn:'push'},
+ {pb:'Remarque déposée',p:'Sur Rokhas.ma',same:1}]},
+ {lab:'Après',after:1,nodes:[
+ {pb:'Demande d’autorisation',p:'Dossier déposé sur Rokhas.ma',same:1},{cn:'info'},
+ {pb:'Application web',p:'Formulaire structuré, injection automatique',hi:1,kz:'−35 min',dl:[['C/T','20 min']]},{cn:'info'},
+ {pb:'Remarque déposée',p:'Sur Rokhas.ma',same:1}]}],cap:'Temps de cycle (C/T) de la saisie, mesuré avant et après.'},
+ en:{rows:[{lab:'Before',nodes:[
+ {pb:'Permit application',p:'File submitted on Rokhas.ma',same:1},{cn:'push'},
+ {pb:'Entering the remark',p:'By hand, one remark at a time',dl:[['C/T','55 min']]},{cn:'push'},
+ {pb:'Remark filed',p:'On Rokhas.ma',same:1}]},
+ {lab:'After',after:1,nodes:[
+ {pb:'Permit application',p:'File submitted on Rokhas.ma',same:1},{cn:'info'},
+ {pb:'Web application',p:'Structured form, automatic entry',hi:1,kz:'−35 min',dl:[['C/T','20 min']]},{cn:'info'},
+ {pb:'Remark filed',p:'On Rokhas.ma',same:1}]}],cap:'Cycle time (C/T) of data entry, measured before and after.'}}};
 
-/* academic projects for the viewer */
+const CASES=[
+{id:'xp-cim',org:'cim',key:'92 %',keyEn:'92%',shots:['cim-overview','cim-types','cim-monthly','cim-matrix'],tools:['Power BI','Power Query','DAX','Python','Pandas','scikit-learn','TF-IDF','PDCA'],
+fr:{when:'juil. – sept. 2026',role:'Stage Data & performance industrielle',t:'Arrêts de production : un historique exploitable et des causes classées automatiquement',keyL:'accuracy du modèle de classification',
+sum:['Six mois d’arrêts saisis en texte libre, difficiles à exploiter ; une grande part classée « autre / non renseigné ».','Un rapport Power BI de 4 pages et un modèle Python qui classe automatiquement les causes d’arrêt.','92 % d’accuracy (F1-macro 0,88), mesurés hors ligne, et un plan PDCA pour la suite.'],
+side:'<h4>Qualité du modèle</h4><div class="mets"><div><b>0,892 ± 0,040</b><small>validation croisée à 5 plis</small></div><div><b>0,88</b><small>F1-macro</small></div><div><b>7</b><small>classes de causes</small></div></div><p class="cav">Scores mesurés hors ligne sur l’historique ; ils ne garantissent pas les performances du modèle en production.</p>',
+P:[['Contexte',"<p>En cimenterie, chaque arrêt d'atelier (broyage, cuisson, convoyage) pèse directement sur la production. Les opérateurs décrivent chaque arrêt en texte libre.</p>"],['Situation initiale',"<p>Six mois d'historique en texte libre, difficiles à exploiter pour le pilotage, avec une part importante d'arrêts classés « autre / non renseigné ».</p>"],['Objectifs','<ul><li>Donner de la visibilité sur les arrêts : nombre, durée, MTTR.</li><li>Identifier les causes et les équipements critiques.</li><li>Classer automatiquement les descriptions d’arrêts.</li></ul>'],['Analyse','<ul><li>Nettoyage et structuration des données sous Power Query.</li><li>Modèle de données et mesures DAX : MTTR, Pareto, répartition par cause.</li><li>Étude de performance d’un broyeur : régressions, percentiles.</li></ul>']],
+D:[['Réalisation','<p>Un rapport Power BI de 4 pages et un pipeline de classification de texte en Python : nettoyage, TF-IDF (1-2 grammes), régression logistique, 7 classes, validation croisée à 5 plis.</p>'],['Résultats','<p>92 % d’accuracy, F1-macro 0,88, validation croisée 0,892 ± 0,040, mesurés hors ligne.</p>'],['Suivi','<p>Un plan d’amélioration continue (PDCA) pour fiabiliser les données et suivre les KPI.</p>']]},
+en:{when:'Jul – Sep 2026',role:'Data & industrial performance internship',t:'Production downtime: a usable history and automatically classified causes',keyL:'accuracy of the classification model',
+sum:['Six months of stoppages recorded as free text, hard to use; a large share labelled “other / not specified”.','A 4-page Power BI report and a Python model that automatically classifies downtime causes.','92% accuracy (macro F1 0.88), measured offline, plus a PDCA plan for follow-up.'],
+side:'<h4>Model quality</h4><div class="mets"><div><b>0.892 ± 0.040</b><small>5-fold cross-validation</small></div><div><b>0.88</b><small>macro F1</small></div><div><b>7</b><small>cause classes</small></div></div><p class="cav">Scores measured offline on historical data; they do not guarantee the model’s performance in live production.</p>',
+P:[['Background','<p>In a cement plant, every workshop stoppage (grinding, kiln, conveying) directly affects output. Operators describe each stoppage as free text.</p>'],['Current condition','<p>Six months of free-text history that was hard to use for performance management, with a large share of stoppages labelled “other / not specified”.</p>'],['Goals','<ul><li>Give visibility on stoppages: count, duration, MTTR.</li><li>Identify the main causes and critical equipment.</li><li>Automatically classify downtime descriptions.</li></ul>'],['Analysis','<ul><li>Data cleaning and structuring in Power Query.</li><li>Data model and DAX measures: MTTR, Pareto, breakdown by cause.</li><li>Performance study of a mill: regressions, percentiles.</li></ul>']],
+D:[['Delivery','<p>A 4-page Power BI report and a text-classification pipeline in Python: cleaning, TF-IDF (1-2 grams), logistic regression, 7 classes, 5-fold cross-validation.</p>'],['Results','<p>92% accuracy, macro F1 0.88, cross-validation 0.892 ± 0.040, measured offline.</p>'],['Follow-up','<p>A continuous-improvement (PDCA) plan to make the data reliable and track the KPIs.</p>']]}},
+{id:'xp-eau',org:'eau',key:'−64 %',keyEn:'−64%',shots:['app-eau'],tools:['HTML','CSS','JavaScript','Rokhas.ma','Chronométrage'],
+fr:{when:'juil. 2025',role:'Stage génie industriel',t:'Remarques techniques sur Rokhas.ma : de la saisie manuelle à l’injection automatique',keyL:'de temps de traitement par remarque',
+sum:['Des remarques techniques saisies à la main sur Rokhas.ma : 55 minutes chacune.','Une application web qui structure le formulaire et injecte les données automatiquement.','20 minutes par remarque : 35 minutes gagnées, soit −64 %.'],
+side:'<h4>Ce que l’application structure</h4><ul class="fields"><li>Numéro Rokhas</li><li>Numéro du titre foncier</li><li>Propriétaire</li><li>Situation (adresse, localisation)</li><li>Consistance du projet</li></ul><p class="cav">Temps mesuré sur le terrain avant, puis à nouveau après la mise en place de l’application.</p>',
+P:[['Contexte',"<p>Pour les demandes d'autorisation de construire, le service émet des remarques techniques « eau et assainissement », saisies sur Rokhas.ma, la plateforme nationale des autorisations d'urbanisme.</p>"],['Situation initiale','<p>Chaque remarque était saisie à la main, une par une : 55 minutes de traitement par remarque, mesurées sur le terrain.</p>'],['Objectifs','<ul><li>Identifier les étapes répétitives de la saisie.</li><li>Proposer une solution digitale simple à adopter.</li><li>Mesurer l’impact réel sur le temps de traitement.</li></ul>'],['Analyse','<ul><li>Observation du processus existant.</li><li>Chronométrage du traitement de chaque remarque.</li><li>Repérage des étapes répétitives de la saisie.</li></ul>']],
+D:[['Solution','<p>Une application web (HTML, CSS, JavaScript) : un formulaire structuré (numéro Rokhas, titre foncier, propriétaire, situation, consistance du projet) qui prépare les données et les injecte automatiquement.</p>'],['Résultats','<p>20 minutes par remarque au lieu de 55 : 35 minutes gagnées, soit −64 %.</p>']]},
+en:{when:'Jul 2025',role:'Industrial engineering internship',t:'Technical remarks on Rokhas.ma: from manual entry to automatic injection',keyL:'processing time per remark',
+sum:['Technical remarks typed by hand into Rokhas.ma: 55 minutes each.','A web application that structures the form and enters the data automatically.','20 minutes per remark: 35 minutes saved, a 64% cut.'],
+side:'<h4>What the application structures</h4><ul class="fields"><li>Rokhas number</li><li>Land title number</li><li>Owner</li><li>Location (address)</li><li>Project description</li></ul><p class="cav">Time measured on site before, then again after the application was put in place.</p>',
+P:[['Background','<p>For building-permit applications, the department issues water and sanitation technical remarks, entered on Rokhas.ma, Morocco’s national platform for planning permits.</p>'],['Current condition','<p>Each remark was typed by hand, one at a time: 55 minutes of processing per remark, measured on site.</p>'],['Goals','<ul><li>Identify the repetitive steps of data entry.</li><li>Propose a digital solution that is easy to adopt.</li><li>Measure the real impact on processing time.</li></ul>'],['Analysis','<ul><li>Observation of the existing process.</li><li>Timing of each remark’s processing.</li><li>Identification of the repetitive entry steps.</li></ul>']],
+D:[['Solution','<p>A web application (HTML, CSS, JavaScript): a structured form (Rokhas number, land title, owner, location, project description) that prepares the data and enters it automatically.</p>'],['Results','<p>20 minutes per remark instead of 55: 35 minutes saved, a 64% cut.</p>']]}}];
+
 const PROJ=[
 {id:'p2',pages:['p2-costs','p2-trs','p2-productivity'],tags:['Power BI','DAX','Modèle en étoile','TRS / OEE'],
 fr:{c:'Industrie',t:'Dashboard industriel multi-services',d:'Schéma en étoile (2 tables de faits, 1 dimension) et mesures DAX : TRS/OEE, taux d’arrêt, coût de non-qualité et productivité par service (maintenance, méthodes, production, qualité…).'},
@@ -509,94 +581,99 @@ en:{c:'Logistics',t:'Inventory management',d:'A 9-table Access database transfor
 fr:{c:'Finance',t:'Umnia Bank — indicateurs bancaires',d:'Rapport de communication financière (PDF) connecté via Power Query ; ROA, ROE, LTAR, LDR et ratio de trésorerie calculés en DAX.'},
 en:{c:'Finance',t:'Umnia Bank — banking ratios',d:'Financial disclosure report (PDF) connected through Power Query; ROA, ROE, LTAR, LDR and cash ratio computed in DAX.'}}];
 const MORE=[
-{id:'smart',fr:['Maintenance · Application','Smart Maint — système de GMAO','Application de gestion de maintenance assistée par ordinateur : suivi des équipements, réduction des temps d’arrêt, stock de pièces détachées.'],en:['Maintenance · Application','Smart Maint — CMMS','Computerised maintenance management application: equipment tracking, downtime reduction, spare-parts inventory.']},
-{id:'deepal',fr:['Marketing · Stratégie','Lancement de la marque Deepal au Maroc','Stratégie de lancement de la Deepal S07 : analyse de marché (SWOT, PESTEL) et mix marketing (4P).'],en:['Marketing · Strategy','Launching the Deepal brand in Morocco','Launch strategy for the Deepal S07: market analysis (SWOT, PESTEL) and marketing mix (4P).']}];
+{id:'smart',fr:['Maintenance, application','Smart Maint — système de GMAO','Application de gestion de maintenance assistée par ordinateur : suivi des équipements, réduction des temps d’arrêt, stock de pièces détachées.'],en:['Maintenance, application','Smart Maint — CMMS','Computerised maintenance management application: equipment tracking, downtime reduction, spare-parts inventory.']},
+{id:'deepal',fr:['Marketing, stratégie','Lancement de la marque Deepal au Maroc','Stratégie de lancement de la Deepal S07 : analyse de marché (SWOT, PESTEL) et mix marketing (4P).'],en:['Marketing, strategy','Launching the Deepal brand in Morocco','Launch strategy for the Deepal S07: market analysis (SWOT, PESTEL) and marketing mix (4P).']}];
 
-/* skills → evidence. ev: [label key, target] ; target '#xp-…' or 'p:<project id>' or '#…' */
-const EVL={cim:{fr:'Ciments du Maroc 2026',en:'Ciments du Maroc 2026'},eau:{fr:'SRM 2025',en:'SRM 2025'},p2:{fr:'Industrie multi-services',en:'Multi-department plant'},conf:{fr:'Confection',en:'Garment production'},stock:{fr:'Gestion de stock',en:'Inventory'},umnia:{fr:'Umnia Bank',en:'Umnia Bank'},smart:{fr:'Smart Maint',en:'Smart Maint'},deepal:{fr:'Deepal',en:'Deepal'}};
-const SK=[
-{fr:['Business Intelligence','Power BI, Power Query, DAX, modélisation en étoile, KPI et data visualisation, Excel avancé'],en:['Business Intelligence','Power BI, Power Query, DAX, star-schema modelling, KPIs and data visualisation, advanced Excel'],ev:['cim','p2','conf','stock','umnia']},
-{fr:['Data & Machine Learning','Python, Pandas, scikit-learn, TF-IDF, régression logistique, validation croisée, SQL'],en:['Data & Machine Learning','Python, Pandas, scikit-learn, TF-IDF, logistic regression, cross-validation, SQL'],ev:['cim']},
-{fr:['Performance industrielle','TRS / OEE, MTTR, analyse Pareto, PDCA, analyse de processus, chronométrage'],en:['Industrial performance','OEE, MTTR, Pareto analysis, PDCA, process analysis, time measurement'],ev:['cim','eau','p2','conf']},
-{fr:['Web & automatisation','HTML, CSS, JavaScript, n8n (workflows)'],en:['Web & automation','HTML, CSS, JavaScript, n8n (workflows)'],ev:['eau']},
-{fr:['Maintenance & systèmes','GMAO, Odoo (ERP), SCADA / DCS, CATIA V5'],en:['Maintenance & systems','CMMS, Odoo (ERP), SCADA / DCS, CATIA V5'],ev:['smart']},
-{fr:['Stratégie & marketing','SWOT, PESTEL, mix marketing (4P)'],en:['Strategy & marketing','SWOT, PESTEL, marketing mix (4P)'],ev:['deepal']}];
-const EVT={cim:'#xp-cim',eau:'#xp-eau',p2:'p:p2',conf:'p:conf',stock:'p:stock',umnia:'p:umnia',smart:'#more',deepal:'#more'};
+/* skills matrix: columns = where, rows = skill → columns where it was applied */
+const COLS=[{k:'cim',s:1,fr:'Ciments du Maroc',en:'Ciments du Maroc',y:'2026',go:'#xp-cim'},{k:'eau',s:1,fr:'SRM Marrakech-Safi',en:'SRM Marrakech-Safi',y:'2025',go:'#xp-eau'},
+{k:'p2',fr:'Industrie multi-services',en:'Multi-department plant',go:'p:p2'},{k:'conf',fr:'Confection',en:'Garment production',go:'p:conf'},{k:'stock',fr:'Gestion de stock',en:'Inventory',go:'p:stock'},{k:'umnia',fr:'Umnia Bank',en:'Umnia Bank',go:'p:umnia'},{k:'smart',fr:'Smart Maint',en:'Smart Maint',go:'#more'},{k:'deepal',fr:'Deepal',en:'Deepal',go:'#more'}];
+const MX=[
+{g:{fr:'Business Intelligence',en:'Business Intelligence'},r:[[{fr:'Power BI',en:'Power BI'},['cim','p2','conf','stock','umnia']],[{fr:'Power Query',en:'Power Query'},['cim','stock','umnia']],[{fr:'DAX',en:'DAX'},['cim','p2','umnia']],[{fr:'Modélisation des données',en:'Data modelling'},['cim','p2']]]},
+{g:{fr:'Data & Machine Learning',en:'Data & Machine Learning'},r:[[{fr:'Python, Pandas',en:'Python, Pandas'},['cim']],[{fr:'scikit-learn : TF-IDF, régression logistique',en:'scikit-learn: TF-IDF, logistic regression'},['cim']],[{fr:'Statistiques : régressions, percentiles',en:'Statistics: regressions, percentiles'},['cim']]]},
+{g:{fr:'Performance industrielle',en:'Industrial performance'},r:[[{fr:'TRS / OEE',en:'OEE'},['p2','conf']],[{fr:'MTTR, analyse Pareto',en:'MTTR, Pareto analysis'},['cim']],[{fr:'Qualité : taux de défaut, non-qualité, OTD',en:'Quality: defect rate, cost of poor quality, OTD'},['p2','conf']],[{fr:'PDCA, amélioration continue',en:'PDCA, continuous improvement'},['cim']],[{fr:'Analyse de processus, chronométrage',en:'Process analysis, time measurement'},['eau']]]},
+{g:{fr:'Digital',en:'Digital'},r:[[{fr:'HTML, CSS, JavaScript',en:'HTML, CSS, JavaScript'},['eau']],[{fr:'GMAO (maintenance)',en:'CMMS (maintenance)'},['smart']]]},
+{g:{fr:'Gestion',en:'Management'},r:[[{fr:'Logistique : stocks, rotation',en:'Logistics: inventory, turnover'},['stock']],[{fr:'Finance : ROA, ROE, LTAR, LDR',en:'Finance: ROA, ROE, LTAR, LDR'},['umnia']],[{fr:'Stratégie : SWOT, PESTEL, 4P',en:'Strategy: SWOT, PESTEL, 4P'},['deepal']]]}];
 
 const CERTS={fr:[['Power BI & données — Microsoft, via Coursera (2026)','Data Modeling in Power BI ; Extract, Transform and Load Data in Power BI ; Harnessing the Power of Data with Power BI ; Power BI & Power Virtual Agents ; Preparing Data for Analysis with Microsoft Excel'],['Python — DataCamp (2024–2026)','Introduction to Python ; Manipulating Time Series Data in Python ; Introduction to Data Visualization with Plotly in Python'],['Digital Manufacturing & Design (2024)','University at Buffalo, The State University of New York, via Coursera']],
 en:[['Power BI & data — Microsoft, via Coursera (2026)','Data Modeling in Power BI; Extract, Transform and Load Data in Power BI; Harnessing the Power of Data with Power BI; Power BI & Power Virtual Agents; Preparing Data for Analysis with Microsoft Excel'],['Python — DataCamp (2024–2026)','Introduction to Python; Manipulating Time Series Data in Python; Introduction to Data Visualization with Plotly in Python'],['Digital Manufacturing & Design (2024)','University at Buffalo, The State University of New York, via Coursera']]};
-const LANGS={fr:[['Arabe','Langue maternelle'],['Français','C1 compréhension, B2 interaction'],['Anglais','B2 compréhension, B1 interaction'],['Espagnol','A2 compréhension, A1 interaction']],
-en:[['Arabic','Native'],['French','C1 comprehension, B2 interaction'],['English','B2 comprehension, B1 interaction'],['Spanish','A2 comprehension, A1 interaction']]};
-const SOFT={fr:[['Travail en équipe',''],['Résolution de problèmes','']],en:[['Teamwork',''],['Problem solving','']]};
-
+const LANGS={fr:[['Arabe','Langue maternelle'],['Français','C1 compréhension, B2 interaction'],['Anglais','B2 compréhension, B1 interaction'],['Espagnol','A2 compréhension, A1 interaction']],en:[['Arabic','Native'],['French','C1 comprehension, B2 interaction'],['English','B2 comprehension, B1 interaction'],['Spanish','A2 comprehension, A1 interaction']]};
+const SOFT={fr:['Travail en équipe','Résolution de problèmes'],en:['Teamwork','Problem solving']};
 const FACTS={fr:[['École','ESITH Casablanca'],['Spécialité','Génie industriel, Business & Data Management'],['Niveau','Cycle ingénieur, 3e année'],['Recherche','Stage PFE'],['Langues','Arabe, français, anglais, espagnol'],['Basé à','Casablanca']],
 en:[['School','ESITH Casablanca'],['Major','Industrial engineering, Business & Data Management'],['Level','Engineering cycle, final year'],['Looking for','Final-year internship (PFE)'],['Languages','Arabic, French, English, Spanish'],['Based in','Casablanca']]};
 const STEPS={fr:[['Comprendre','Je pars du processus et de la question opérationnelle : où se perd la performance ?'],['Fiabiliser','Je collecte, nettoie et structure les données pour qu’on puisse s’y fier.'],['Construire','Je développe le tableau de bord, le modèle ou l’outil qui répond à la question.'],['Améliorer','Je mesure le gain et je traduis les résultats en actions de suivi.']],
 en:[['Understand','I start from the process and the operational question: where is performance being lost?'],['Clean','I collect, clean and structure the data so it can be trusted.'],['Build','I build the dashboard, model or tool that answers the question.'],['Improve','I measure the gain and turn results into follow-up actions.']]};
 const TL=[
-{c:'next',fr:['Prochaine étape','Stage de fin d’études (PFE)','','Performance industrielle, Business Intelligence, data analytics ou transformation digitale.'],en:['Next step','Final-year internship (PFE)','','Industrial performance, Business Intelligence, data analytics or digital transformation.']},
-{c:'',o:'cim',fr:['juil. – sept. 2026','Stage — Data & performance industrielle','','Dashboard Power BI des arrêts, classification automatique de leurs causes et plan PDCA.'],en:['Jul – Sep 2026','Internship — Data & industrial performance','','Power BI downtime dashboard, automatic classification of their causes and PDCA plan.']},
-{c:'',o:'eau',fr:['juil. 2025','Stage — Génie industriel','','Application web d’injection automatique des remarques techniques sur Rokhas.ma : de 55 à 20 minutes par remarque.'],en:['Jul 2025','Internship — Industrial engineering','','Web application that automatically enters technical remarks on Rokhas.ma: from 55 to 20 minutes per remark.']},
-{c:'edu',fr:['2024 – aujourd’hui','Diplôme d’Ingénieur d’État — Génie industriel, option Business & Data Management','ESITH, École Supérieure des Industries du Textile et de l’Habillement, Casablanca',''],en:['2024 – present','State Engineering Degree — Industrial Engineering, Business & Data Management','ESITH, Higher School of Textile and Clothing Industries, Casablanca','']},
-{c:'edu',fr:['2022 – 2024','Classes préparatoires aux grandes écoles, filière TSI','Lycée Moulay Abdellah, Safi',''],en:['2022 – 2024','Preparatory classes for engineering schools, TSI track','Lycée Moulay Abdellah, Safi','']}];
+{c:'next',fr:['Prochaine étape','Stage de fin d’études (PFE)','Performance industrielle, Business Intelligence, data analytics ou transformation digitale.'],en:['Next step','Final-year internship (PFE)','Industrial performance, Business Intelligence, data analytics or digital transformation.']},
+{o:'cim',fr:['juil. – sept. 2026','Stage — Data & performance industrielle','Dashboard Power BI des arrêts, classification automatique de leurs causes et plan PDCA.'],en:['Jul – Sep 2026','Internship — Data & industrial performance','Power BI downtime dashboard, automatic classification of their causes and PDCA plan.']},
+{o:'eau',fr:['juil. 2025','Stage — Génie industriel','Application web d’injection automatique des remarques techniques sur Rokhas.ma : de 55 à 20 minutes par remarque.'],en:['Jul 2025','Internship — Industrial engineering','Web application that automatically enters technical remarks on Rokhas.ma: from 55 to 20 minutes per remark.']},
+{c:'edu',w:{fr:'ESITH, École Supérieure des Industries du Textile et de l’Habillement, Casablanca',en:'ESITH, Higher School of Textile and Clothing Industries, Casablanca'},fr:['2024 – aujourd’hui','Diplôme d’Ingénieur d’État — Génie industriel, option Business & Data Management',''],en:['2024 – present','State Engineering Degree — Industrial Engineering, Business & Data Management','']},
+{c:'edu',w:{fr:'Lycée Moulay Abdellah, Safi',en:'Lycée Moulay Abdellah, Safi'},fr:['2022 – 2024','Classes préparatoires aux grandes écoles, filière TSI',''],en:['2022 – 2024','Preparatory classes for engineering schools, TSI track','']}];
 
-/* ===================== RENDERING ===================== */
+/* ============== RENDERING ============== */
 let L='fr';try{const s=localStorage.getItem('ml-lang');if(s==='fr'||s==='en')L=s}catch(e){}
-let cur='p2',page=0;
+let cur='p2',page=0;const casePage={};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const pic=(id,alt,lazy=1)=>{const g=IMG[id];return `<img src="img/${id}.webp" width="${g.w}" height="${g.h}" alt="${alt}"${lazy?' loading="lazy"':''}>`};
-const bars=()=>{const fr=L==='fr';return `<div class="bars"><div class="bar"><div><span>${fr?'Avant : saisie manuelle':'Before: manual entry'}</span><b>55 min</b></div><i style="--w:100%"></i></div><div class="bar after"><div><span>${fr?'Après : application web':'After: web application'}</span><b>20 min</b></div><i style="--w:36.4%"></i></div></div><p style="margin:0 0 6px"><b style="font:700 22px var(--cond)">−35 min</b> ${fr?'gagnées sur chaque remarque.':'saved on every remark.'}</p>`};
+const kz=(txt,cls='')=>`<span class="kz ${cls}">${KZ}<i>${txt}</i></span>`;
+const bars=()=>{const fr=L==='fr';return `<div class="bars"><div class="bar"><div><span>${fr?'Avant : saisie manuelle':'Before: manual entry'}</span><b>55 min</b></div><i style="--w:100%"></i></div><div class="bar after"><div><span>${fr?'Après : application web':'After: web application'}</span><b>20 min</b></div><i style="--w:36.4%"></i></div></div>`};
+const ICON={push:'<span class="push"></span>',info:'<svg class="zz" aria-hidden="true"><use href="#zzs"/></svg>'};
 
-function a3html(a){const c=a[L],t=T[L],o=ORG[a.org][L];
- const shots=`<div class="thumbs${a.shots.length<2?' one':''}">${a.shots.map(s=>`<button class="th" type="button" data-open="${s}" data-set="${a.id}">${pic(s,IMG[s][L][0])}${a.org==='cim'?`<em class="blur">${LOCK}${t.blur}</em>`:''}<span>${IMG[s][L][0]}</span></button>`).join('')}</div>`;
- const blk=(arr,start)=>arr.map(([h,v],i)=>`<div class="blk"><i>${start+i}</i><div><h4>${h}</h4>${v.replace('@SHOTS',shots).replace('@BARS',bars())}</div></div>`).join('');
- return `<article class="a3" id="${a.id}" aria-labelledby="${a.id}-t">
- <div class="a3h"><div><h3 id="${a.id}-t">${c.t}</h3><div class="meta"><b>${o}</b><span>${c.when}</span><span>${c.role}</span></div></div>
- <div class="key"><strong>${L==='fr'?a.key:a.keyEn}</strong><span>${c.keyL}</span></div>
- <div class="sum">${[t.sP,t.sD,t.sR].map((h,i)=>`<div><b>${h}</b><p>${c.sum[i]}</p></div>`).join('')}</div></div>
- <div class="a3b"><div class="col"><div class="colh"><i class="on">P</i><span>${t.plan}</span></div>${blk(c.P,1)}</div>
- <div class="col"><div class="colh"><i class="on">D</i><i class="on">C</i><i class="on">A</i><span>${t.dca}</span></div>${blk(c.D,5)}</div></div>
- <div class="a3f"><span>${t.tools}</span>${a.tools.map(x=>`<span class="chip">${x}</span>`).join('')}</div></article>`}
+function flowHTML(k){const f=FLOW[k][L],t=T[L];
+ const rows=f.rows.map(r=>`<div class="row">${r.lab?`<p class="rl${r.after?' after':''}">${r.lab}</p>`:''}<div class="nodes">${r.nodes.map(n=>{
+  if(n.cn)return `<span class="cn${n.inv?' iv':''}">${n.inv?`<svg class="tri" aria-hidden="true"><use href="#tris"/></svg><small>${n.inv}</small>`:''}${ICON[n.cn]}</span>`;
+  return `<div class="pb${n.hi?' hi':''}${n.same?' same':''}"><b>${n.pb}</b><p>${n.p}</p>${n.dl?`<dl>${n.dl.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`:''}${n.kz?kz(n.kz):''}</div>`}).join('')}</div></div>`).join('');
+ return `<figure class="flow">${rows}<figcaption><b>${f.cap}</b><span class="leg"><span class="push" aria-hidden="true"></span>${t.legPush}</span><span class="leg"><svg class="zz" aria-hidden="true"><use href="#zzs"/></svg>${t.legInfo}</span><span class="leg"><svg class="tri" style="width:22px;height:20px" aria-hidden="true"><use href="#tris"/></svg>${t.legInv}</span><span class="leg">${kz('','')}${t.legKz}</span></figcaption></figure>`}
+
+function caseHTML(a){const c=a[L],t=T[L],p=casePage[a.id]||0,id=a.shots[p];
+ const shot=a.org==='cim'?`<div class="mon"><button class="scr" type="button" data-open="${id}" data-set="${a.id}" aria-label="${t.open}">${pic(id,IMG[id][L][0])}<em class="blur">${LOCK}${t.blur}</em></button><div class="ptabs" role="group" aria-label="Pages">${a.shots.map((s,i)=>`<button type="button" data-cpage="${a.id}:${i}" aria-selected="${i===p}">${IMG[s][L][0]}</button>`).join('')}</div></div><div class="stand"></div>`
+  :`<div class="brw"><div class="bar"><i></i><i></i><i></i><span>${IMG[id][L][0]}</span></div><button type="button" data-open="${id}" data-set="${a.id}" aria-label="${t.open}">${pic(id,IMG[id][L][0])}</button></div>`;
+ const blk=(arr,s)=>arr.map(([h,v],i)=>`<div class="blk"><i>${s+i}</i><div><h5>${h}</h5>${v}</div></div>`).join('');
+ return `<article class="case" id="${a.id}" aria-labelledby="${a.id}-t">
+ <div class="ch"><div><p class="co">${ORG[a.org][L]}</p><p class="meta"><span>${c.when}</span><span>${c.role}</span></p><h3 id="${a.id}-t">${c.t}</h3></div>
+ <div class="keyw">${kz(L==='fr'?a.key:a.keyEn)}<span>${c.keyL}</span></div></div>
+ <div class="sum">${[t.sP,t.sD,t.sR].map((h,i)=>`<div><b>${h}</b><p>${c.sum[i]}</p></div>`).join('')}</div>
+ ${flowHTML(a.org)}
+ <div class="deliv"><div>${shot}</div><div class="side">${c.side}</div></div>
+ <details class="a3"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 6 6 6-6 6"/></svg>${t.a3o}</summary>
+ <div class="a3b"><div><p class="colh"><i>P</i>${t.plan}</p>${blk(c.P,1)}</div><div><p class="colh"><i>D</i><i>C</i><i>A</i>${t.dca}</p>${blk(c.D,5)}</div></div></details>
+ <div class="tools"><span>${t.tools}</span>${a.tools.map(x=>`<span class="chip">${x}</span>`).join('')}</div></article>`}
 
 function drawViewer(){const p=PROJ.find(x=>x.id===cur),c=p[L],id=p.pages[page]||p.pages[0];
  $('#vlist').innerHTML=PROJ.map(x=>`<button type="button" role="tab" id="tab-${x.id}" aria-selected="${x.id===cur}" aria-controls="vstage" data-proj="${x.id}"><small>${x[L].c}</small><b>${x[L].t}</b></button>`).join('');
  $('#vstage').setAttribute('aria-labelledby','tab-'+cur);
  $('#vstage').innerHTML=`<button class="vimg" type="button" data-open="${id}" data-set="viewer" aria-label="${T[L].open}">${pic(id,IMG[id][L][0],0)}</button>
- ${p.pages.length>1?`<div class="vtabs" role="group" aria-label="Pages">${p.pages.map((g,i)=>`<button type="button" data-page="${i}" aria-selected="${i===page}">${IMG[g][L][0]}</button>`).join('')}</div>`:''}
+ <div class="ptabs" role="group" aria-label="Pages">${p.pages.map((g,i)=>`<button type="button" data-page="${i}" aria-selected="${i===page}">${IMG[g][L][0]}</button>`).join('')}</div>
  <div class="vtxt"><div><h3 style="font-size:26px;margin-bottom:8px">${c.t}</h3><p>${c.d}</p></div><div class="chips">${p.tags.map(x=>`<span class="chip">${x}</span>`).join('')}</div></div>`;
  typo($('#vstage'));typo($('#vlist'))}
 
 function render(){const t=T[L];document.documentElement.lang=L;
  $$('[data-t]').forEach(e=>{const v=t[e.dataset.t];if(v!=null)e.textContent=v});
  $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
- $('#a3s').innerHTML=A3.map(a3html).join('');
+ $('#cases').innerHTML=CASES.map(caseHTML).join('');
  drawViewer();
- $('#more').innerHTML=MORE.map(m=>`<div class="mi"><small>${m[L][0]}</small><h4>${m[L][1]}</h4><p>${m[L][2]}</p></div>`).join('');
- $('#skt').innerHTML=`<thead><tr><th>${t.thD}</th><th>${t.thT}</th><th>${t.thE}</th></tr></thead><tbody>${SK.map(s=>`<tr><td>${s[L][0]}</td><td data-l="${t.thT}">${s[L][1]}</td><td data-l="${t.thE}"><div class="ev">${s.ev.map(k=>{const tg=EVT[k];return tg.startsWith('p:')?`<a href="#projets" data-goproj="${tg.slice(2)}">${EVL[k][L]}</a>`:`<a href="${tg}">${EVL[k][L]}</a>`}).join('')}</div></td></tr>`).join('')}</tbody>`;
+ $('#more').innerHTML=MORE.map(m=>`<div class="mi" id="pr-${m.id}"><small>${m[L][0]}</small><h4>${m[L][1]}</h4><p>${m[L][2]}</p></div>`).join('');
+ $('#mtx').innerHTML=`<thead><tr><th scope="col">${t.mxCorner}</th>${COLS.map(c=>{const href=c.go.startsWith('p:')?'#projets':c.go;return `<th scope="col"><a href="${href}"${c.go.startsWith('p:')?` data-goproj="${c.go.slice(2)}"`:''}><small>${c.s?t.stage:t.proj}</small><b>${c[L]}</b>${c.y?`<em>${c.y}</em>`:''}</a></th>`}).join('')}</tr></thead><tbody>${MX.map(g=>`<tr class="g"><th scope="rowgroup" colspan="${COLS.length+1}">${g.g[L]}</th></tr>${g.r.map(([s,on])=>`<tr><th scope="row">${s[L]}</th>${COLS.map(c=>on.includes(c.k)?`<td class="on"><span class="dot" role="img" aria-label="${s[L]} — ${c[L]}"></span></td>`:'<td></td>').join('')}</tr>`).join('')}`).join('')}</tbody>`;
  $('#certs').innerHTML=CERTS[L].map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span></li>`).join('');
  $('#langs').innerHTML=LANGS[L].map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span></li>`).join('');
- $('#soft').innerHTML=SOFT[L].map(c=>`<li><b>${c[0]}</b></li>`).join('');
+ $('#soft').innerHTML=SOFT[L].map(c=>`<li><b>${c}</b></li>`).join('');
  $('#facts').innerHTML=FACTS[L].map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
- $('#steps').innerHTML=STEPS[L].map((s,i)=>`<div class="st"><i>${i+1}</i><h4>${s[0]}</h4><p>${s[1]}</p></div>`).join('');
- $('#tl').innerHTML=TL.map(e=>{const c=e[L];const where=e.o?ORG[e.o][L]:c[2];return `<div class="ti ${e.c}"><time>${c[0]}</time><span class="dot"></span><div class="tx"><h4>${c[1]}</h4>${where?`<p class="wh">${where}</p>`:''}${c[3]?`<p>${c[3]}</p>`:''}</div></div>`}).join('');
+ $('#steps').innerHTML=STEPS[L].map((s,i)=>`${i?'<span class="cn"><span class="push"></span></span>':''}<div class="pb${i===3?' hi':''}"><b>${i+1}. ${s[0]}</b><p>${s[1]}</p></div>`).join('');
+ $('#tl').innerHTML=TL.map(e=>{const c=e[L];const where=e.o?ORG[e.o][L]:(e.w?e.w[L]:'');return `<div class="ti ${e.c||''}"><time>${c[0]}</time><span class="dot2"></span><div class="tx"><h4>${c[1]}</h4>${where?`<p class="wh">${where}</p>`:''}${c[2]?`<p>${c[2]}</p>`:''}</div></div>`}).join('');
  $('#copied').textContent='';
- watchBars();
- typo(document.body);
+ watchBars();typo(document.body);
  if(lb.open)show();
 }
 
 /* French typography: narrow no-break space before : ; ? ! % and inside « » */
 function typo(root){if(L!=='fr'||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let n;
- while(n=w.nextNode()){const v=n.nodeValue,r=v.replace(/ ([:;?!»%])/g,'\u202f$1').replace(/« /g,'«\u202f');if(r!==v)n.nodeValue=r}}
-/* bars: animate once when visible */
+ while(n=w.nextNode()){const v=n.nodeValue,r=v.replace(/ ([:;?!»%])/g,' $1').replace(/« /g,'« ');if(r!==v)n.nodeValue=r}}
+
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}}),{threshold:.35}):null;
 function watchBars(){$$('.bars').forEach(b=>{if(io)io.observe(b);else b.classList.add('go')})}
 
-/* hero counter, part of the load sequence */
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!rm){const el=$('#cnt'),t0=performance.now()+600;const tick=n=>{const k=Math.max(0,Math.min(1,(n-t0)/1300));el.textContent=Math.round(92*(1-Math.pow(1-k,3)))+(L==='fr'?'\u202f%':'%');if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+if(!rm){const el=$('#cnt'),t0=performance.now()+700;const tick=n=>{const k=Math.max(0,Math.min(1,(n-t0)/1300));el.textContent=Math.round(92*(1-Math.pow(1-k,3)))+(L==='fr'?' %':'%');if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 
-/* scroll progress + active link */
 const secs=$$('main section[id]');
 function onScroll(){const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$('#prog').style.transform=`scaleX(${max>0?h.scrollTop/max:0})`;
  let c='';secs.forEach(s=>{if(s.getBoundingClientRect().top<140)c=s.id});$$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+c))}
@@ -618,16 +695,15 @@ st.addEventListener('touchend',e=>{if(sx==null||st.classList.contains('z'))retur
 document.addEventListener('keydown',e=>{
  if(lb.open){if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);return}
  const tab=e.target.closest&&e.target.closest('#vlist [role=tab]');
- if(tab&&(e.key==='ArrowDown'||e.key==='ArrowRight'||e.key==='ArrowUp'||e.key==='ArrowLeft')){e.preventDefault();const i=PROJ.findIndex(x=>x.id===cur),n=(i+(e.key==='ArrowDown'||e.key==='ArrowRight'?1:-1)+PROJ.length)%PROJ.length;cur=PROJ[n].id;page=0;drawViewer();$('#tab-'+cur).focus()}});
+ if(tab&&['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();const i=PROJ.findIndex(x=>x.id===cur),n=(i+(e.key==='ArrowDown'||e.key==='ArrowRight'?1:-1)+PROJ.length)%PROJ.length;cur=PROJ[n].id;page=0;drawViewer();$('#tab-'+cur).focus()}});
 
-/* clicks */
 document.addEventListener('click',e=>{
  const o=e.target.closest('[data-open]');
  if(o){const s=o.dataset.set;let list;
-  if(s==='viewer')list=PROJ.find(x=>x.id===cur).pages;
-  else{const a=A3.find(x=>x.id===s);list=a?a.shots:[o.dataset.open]}
+  if(s==='viewer')list=PROJ.find(x=>x.id===cur).pages;else{const a=CASES.find(x=>x.id===s);list=a?a.shots:[o.dataset.open]}
   openLB(list,list.indexOf(o.dataset.open));return}
- if(e.target.closest('[data-cv]')){openLB(['cv'],0);return}
+ if(e.target.closest('[data-cv]')){e.preventDefault();openLB(['cv'],0);return}
+ const cp=e.target.closest('[data-cpage]');if(cp){const [cid,i]=cp.dataset.cpage.split(':');casePage[cid]=+i;const a=CASES.find(x=>x.id===cid);const el=$('#'+cid),open=el.querySelector('details').open;el.outerHTML=caseHTML(a);if(open)$('#'+cid+' details').open=true;typo($('#'+cid));watchBars();return}
  const p=e.target.closest('[data-proj]');if(p){cur=p.dataset.proj;page=0;drawViewer();return}
  const g=e.target.closest('[data-page]');if(g){page=+g.dataset.page;drawViewer();return}
  const gp=e.target.closest('[data-goproj]');if(gp){cur=gp.dataset.goproj;page=0;drawViewer()}
